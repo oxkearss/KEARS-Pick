@@ -1,0 +1,77 @@
+{
+  "manifest_version": 3,
+  "name": "KEARS Pick",
+  "description": "X/Twitter 效率与视觉增强插件：自动补回隐藏浏览量与书签数、实时推文流速榜、发帖胶囊双钮液态玻璃与自定义主题配色、特关头像圈、本地博主分组与 Markdown 素材归档。",
+  "version": "0.7.3",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "KEARS Pick",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "pulse-net.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "core.js",
+        "theme.js",
+        "flow.js",
+        "site.js",
+        "pulse.js",
+        "signal.js",
+        "stream.js",
+        "desk.js"
+      ],
+      "css": [
+        "site.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://pbs.twimg.com/*",
+    "https://x.com/*",
+    "https://pro.x.com/*"
+  ],
+  "default_locale": "zh_CN",
+  "optional_host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*",
+    "https://api.openai.com/*",
+    "https://api.deepseek.com/*",
+    "https://openrouter.ai/*",
+    "https://api.moonshot.ai/*",
+    "https://api.moonshot.cn/*",
+    "https://dashscope.aliyuncs.com/*",
+    "https://dashscope-intl.aliyuncs.com/*",
+    "https://dashscope-us.aliyuncs.com/*",
+    "https://cn-hongkong.dashscope.aliyuncs.com/*",
+    "https://api.siliconflow.cn/*",
+    "https://api.siliconflow.com/*"
+  ]
+}

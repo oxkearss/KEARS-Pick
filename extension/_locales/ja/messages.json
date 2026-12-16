@@ -1,0 +1,1067 @@
+{
+  "aboutShowUpdateNotes": {
+    "message": "更新内容を表示"
+  },
+  "aboutShowUpdateNotesNoTab": {
+    "message": "先に X ページを開いてから、もう一度お試しください。"
+  },
+  "aboutShowUpdateNotesSent": {
+    "message": "現在の X ページで更新ポップアップを開きました。"
+  },
+  "aboutUpdatesDesc": {
+    "message": "現在の X ページで最新の更新ポップアップを開きます。"
+  },
+  "aboutUpdatesTitle": {
+    "message": "更新内容"
+  },
+  "accLeaderboard": {
+    "message": "ランキングとバッジ"
+  },
+  "accOther": {
+    "message": "その他の機能と設定"
+  },
+  "accPro": {
+    "message": "ライセンス / Pro"
+  },
+  "accRateFilter": {
+    "message": "流速フィルター"
+  },
+  "accRateFilterSub": {
+    "message": "Pro"
+  },
+  "activateTitle": {
+    "message": "既存ライセンスを有効化"
+  },
+  "advAppearanceTitle": {
+    "message": "外観"
+  },
+  "advBadgeThresholdsTitle": {
+    "message": "バッジ閾値とスタイル"
+  },
+  "advGrokShortTitle": {
+    "message": "AI 返信 — プロンプトテンプレート"
+  },
+  "advLeaderboardTitle": {
+    "message": "ランキング詳細"
+  },
+  "advOtherFeaturesTitle": {
+    "message": "その他の機能"
+  },
+  "aiApiKeyLabel": {
+    "message": "API Key"
+  },
+  "aiBaseUrlLabel": {
+    "message": "Base URL"
+  },
+  "aiCheckLoginStatus": {
+    "message": "Grok の準備状態を確認"
+  },
+  "aiGenerationSettingsTitle": {
+    "message": "生成設定"
+  },
+  "aiModelLabel": {
+    "message": "モデル"
+  },
+  "aiPlatformLabel": {
+    "message": "プラットフォーム"
+  },
+  "aiProviderHint": {
+    "message": "クラウドプロバイダーには投稿の文脈が送信されます。Ollama はローカルで動作します。"
+  },
+  "aiProviderHintCloud": {
+    "message": "クラウドプロバイダーには投稿本文と返信の文脈が送信されます。"
+  },
+  "aiProviderHintGrok": {
+    "message": "X Grok は現在の X ログイン状態を使います。API Key は不要です。"
+  },
+  "aiProviderHintOllama": {
+    "message": "Ollama はローカルで動作します。Ollama が起動済みで、モデルがダウンロード済みであることを確認してください。"
+  },
+  "aiProviderLabel": {
+    "message": "プロバイダー"
+  },
+  "aiProviderOllama": {
+    "message": "Ollama"
+  },
+  "aiProviderOllamaDesc": {
+    "message": "ローカルモデルサービス"
+  },
+  "aiProviderOpenAICompatible": {
+    "message": "OpenAI 互換"
+  },
+  "aiProviderOpenAICompatibleDesc": {
+    "message": "OpenAI、DeepSeek、OpenRouter など"
+  },
+  "aiProviderTitle": {
+    "message": "AI コメントプロバイダー"
+  },
+  "aiProviderXGrok": {
+    "message": "X Grok"
+  },
+  "aiProviderXGrokDesc": {
+    "message": "現在の X ログイン状態を使用"
+  },
+  "aiReplyCountLabel": {
+    "message": "返信数"
+  },
+  "aiServiceConfigTitle": {
+    "message": "サービス設定"
+  },
+  "aiTestConnection": {
+    "message": "接続をテスト"
+  },
+  "aiTestFailed": {
+    "message": "接続テストに失敗しました"
+  },
+  "aiTestOk": {
+    "message": "接続テストに成功しました"
+  },
+  "aiTestRunning": {
+    "message": "接続をテスト中..."
+  },
+  "badgeStyleInlineClassic": {
+    "message": "クラシックインライン"
+  },
+  "badgeStyleLabel": {
+    "message": "🏷️ バッジスタイル"
+  },
+  "badgeStylePillSolid": {
+    "message": "ソリッドピル"
+  },
+  "btnAdd": {
+    "message": "追加"
+  },
+  "btnBack": {
+    "message": "戻る"
+  },
+  "btnCancel": {
+    "message": "キャンセル"
+  },
+  "btnConfigure": {
+    "message": "設定 →"
+  },
+  "btnDelete": {
+    "message": "削除"
+  },
+  "btnReset": {
+    "message": "リセット"
+  },
+  "btnResetTemplates": {
+    "message": "デフォルトに戻す"
+  },
+  "btnSave": {
+    "message": "保存"
+  },
+  "btnSaved": {
+    "message": "保存しました"
+  },
+  "cardFreeFeaturesTitle": {
+    "message": "無料機能"
+  },
+  "cardProFeaturesSub": {
+    "message": "一部の高度な追加機能"
+  },
+  "cardProFeaturesTitle": {
+    "message": "Pro 機能"
+  },
+  "cfAddRule": {
+    "message": "ルールを追加"
+  },
+  "cfAutoSaved": {
+    "message": "自動保存しました"
+  },
+  "cfBlacklistHandles": {
+    "message": "ブロックするアカウント"
+  },
+  "cfCustomEmpty": {
+    "message": "カスタムルールはまだありません。"
+  },
+  "cfCustomTitle": {
+    "message": "カスタムルール"
+  },
+  "cfDeleteRule": {
+    "message": "ルールを削除"
+  },
+  "cfEnabled": {
+    "message": "成人向け / 広告 / 誘導返信を隠す"
+  },
+  "cfLevel": {
+    "message": "フィルター強度"
+  },
+  "cfLevelLight": {
+    "message": "軽め"
+  },
+  "cfLevelStandard": {
+    "message": "標準"
+  },
+  "cfLevelStrict": {
+    "message": "強め"
+  },
+  "cfLockedHint": {
+    "message": "コンテンツフィルターは無料で使えます。ここで有効化できます。"
+  },
+  "cfRuleCounts": {
+    "message": "内蔵ルール $COUNT$ 件、カスタム $CUSTOM$ 件が有効です。",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1"
+      },
+      "CUSTOM": {
+        "content": "$2"
+      }
+    }
+  },
+  "cfRuleHint": {
+    "message": "ルールはブラウザ内だけで実行され、内容はアップロードされません。ホワイトリスト、ハードルール、強度しきい値の順に適用します。"
+  },
+  "cfRulesDaysAgo": {
+    "message": "$N$ 日前",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfRulesHoursAgo": {
+    "message": "$N$ 時間前",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfRulesJustNow": {
+    "message": "たった今"
+  },
+  "cfRulesMinutesAgo": {
+    "message": "$N$ 分前",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfRulesRefresh": {
+    "message": "今すぐ更新を確認"
+  },
+  "cfRulesRefreshErr": {
+    "message": "取得に失敗しました。後ほど再試行してください。"
+  },
+  "cfRulesRefreshOk": {
+    "message": "ルールを更新しました。"
+  },
+  "cfRulesRefreshing": {
+    "message": "取得中…"
+  },
+  "cfRulesSourceBundled": {
+    "message": "ルール元: 同梱"
+  },
+  "cfRulesSourceRemote": {
+    "message": "ルール元: リモート · 更新 $AGO$",
+    "placeholders": {
+      "AGO": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfTitle": {
+    "message": "コンテンツフィルター"
+  },
+  "cfValue": {
+    "message": "キーワード / 正規表現 / ドメイン"
+  },
+  "cfWhitelistDomains": {
+    "message": "許可するドメイン"
+  },
+  "cfWhitelistFollowing": {
+    "message": "フォロー中のアカウントは常に許可"
+  },
+  "cfWhitelistHandles": {
+    "message": "許可するアカウント"
+  },
+  "cfWhitelistTitle": {
+    "message": "ホワイトリスト / ブラックリスト設定"
+  },
+  "chipComingSoon": {
+    "message": "近日公開"
+  },
+  "chipEnabled": {
+    "message": "有効"
+  },
+  "chipTierFree": {
+    "message": "無料"
+  },
+  "chipTierPro": {
+    "message": "Pro"
+  },
+  "chipTierTrial": {
+    "message": "トライアル"
+  },
+  "chipTrialDays": {
+    "message": "残り $DAYS$ 日",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "chipTrialOne": {
+    "message": "残り 1 日"
+  },
+  "comingListTitle": {
+    "message": "v1.8.0 で公開予定"
+  },
+  "communityDevBadge": {
+    "message": "KEARS ローカルビルド"
+  },
+  "communityDevSub": {
+    "message": "ローカル機能は有効です。会員登録、ライセンス認証、試用期限はありません。X Viral Monitor (MIT) をベースにしています。"
+  },
+  "contentBookmarkMenuCheckFailed": {
+    "message": "現在のフォルダーを確認できません。フォルダーをクリックして再試行してください。"
+  },
+  "contentBookmarkMenuChecking": {
+    "message": "現在のフォルダーを確認中…"
+  },
+  "contentBookmarkMenuInFolder": {
+    "message": "保存先:"
+  },
+  "contentBookmarkMenuLoadFailed": {
+    "message": "フォルダーの読み込みに失敗しました。X Premium が必要な可能性があります。"
+  },
+  "contentBookmarkMenuLoadingFolders": {
+    "message": "ブックマークフォルダーを読み込み中…"
+  },
+  "contentBookmarkMenuNewFolderPlaceholder": {
+    "message": "+ 新規フォルダー（Enter）"
+  },
+  "contentBookmarkMenuNoFolders": {
+    "message": "フォルダーはまだありません"
+  },
+  "contentBookmarkMenuNotInAny": {
+    "message": "どのフォルダーにも入っていません"
+  },
+  "contentBookmarks": {
+    "message": "ブックマーク"
+  },
+  "contentCopyMdAttribution": {
+    "message": "via X Viral Monitor"
+  },
+  "contentCopyMdCopyFailed": {
+    "message": "コピーに失敗しました"
+  },
+  "contentCopyMdDone": {
+    "message": "コピーしました！"
+  },
+  "contentCopyMdLabel": {
+    "message": "Markdown としてコピー"
+  },
+  "contentCopyMdNoTweetFound": {
+    "message": "投稿が見つかりません"
+  },
+  "contentCopyTweetCommentsDone": {
+    "message": "投稿とコメントをコピーしました！"
+  },
+  "contentCopyTweetCommentsHeading": {
+    "message": "コメント"
+  },
+  "contentCopyTweetCommentsLabel": {
+    "message": "投稿とコメントをコピー"
+  },
+  "contentFallbackTweetLabel": {
+    "message": "投稿"
+  },
+  "contentLbHotActiveNotice": {
+    "message": "ホットのみが有効です。基準未満の投稿は非表示です。"
+  },
+  "contentLbHotDetails": {
+    "message": "Pro の対象範囲を見る"
+  },
+  "contentLbHotEnabledToast": {
+    "message": "ホットのみが有効です。基準に満たない投稿はこのページから非表示になります。"
+  },
+  "contentLbHotOnly": {
+    "message": "ホットのみ"
+  },
+  "contentLbHotOpenSite": {
+    "message": "公式サイトを開く"
+  },
+  "contentLbHotProSub": {
+    "message": "低表示数の投稿を非表示にし、実際に拡散している投稿だけ残す"
+  },
+  "contentLbHotProTitle": {
+    "message": "流速フィルターは Pro 機能"
+  },
+  "contentLbHotScopeCurrent": {
+    "message": "現在"
+  },
+  "contentLbHotScopeHome": {
+    "message": "ホーム / おすすめ"
+  },
+  "contentLbHotScopeList": {
+    "message": "リスト"
+  },
+  "contentLbHotScopeProfile": {
+    "message": "プロフィール"
+  },
+  "contentLbHotScopeStatus": {
+    "message": "投稿詳細"
+  },
+  "contentLbHotScopeTitle": {
+    "message": "適用範囲"
+  },
+  "contentLeaderboardBackToPrevious": {
+    "message": "前のスクロール位置に戻る"
+  },
+  "contentLeaderboardClose": {
+    "message": "注目投稿リストを閉じる"
+  },
+  "contentLeaderboardCloseSettings": {
+    "message": "設定を閉じる"
+  },
+  "contentLeaderboardColumns": {
+    "message": "表示する列"
+  },
+  "contentLeaderboardDragToMove": {
+    "message": "ドラッグして移動"
+  },
+  "contentLeaderboardEdgeHide": {
+    "message": "端に隠す"
+  },
+  "contentLeaderboardEdgeShow": {
+    "message": "展開"
+  },
+  "contentLeaderboardSettings": {
+    "message": "注目投稿リストの設定を開く"
+  },
+  "contentLeaderboardSettingsAutoSave": {
+    "message": "変更は自動保存され、このページにすぐ反映されます。"
+  },
+  "contentLeaderboardSettingsPanelTitle": {
+    "message": "注目投稿リスト設定"
+  },
+  "contentLeaderboardTitle": {
+    "message": "このページの注目投稿"
+  },
+  "contentLeaderboardTotalViews": {
+    "message": "総表示回数"
+  },
+  "contentLikes": {
+    "message": "いいね"
+  },
+  "contentPosted": {
+    "message": "投稿日時"
+  },
+  "contentReplies": {
+    "message": "返信"
+  },
+  "contentRetweets": {
+    "message": "リポスト"
+  },
+  "contentStarChartAttribution": {
+    "message": "via X Viral Monitor"
+  },
+  "contentStarChartClose": {
+    "message": "閉じる"
+  },
+  "contentStarChartDone": {
+    "message": "完了 — {{COUNT}} 名のサポーター"
+  },
+  "contentStarChartDoneTruncated": {
+    "message": "上限到達 — {{COUNT}} 名読み込み済み（さらに存在）"
+  },
+  "contentStarChartEmpty": {
+    "message": "このツイートにはまだサポーターがいません"
+  },
+  "contentStarChartError": {
+    "message": "読み込み失敗：{{REASON}}"
+  },
+  "contentStarChartFilterAll": {
+    "message": "全て"
+  },
+  "contentStarChartFilterBoth": {
+    "message": "両方"
+  },
+  "contentStarChartFilterQuote": {
+    "message": "引用"
+  },
+  "contentStarChartFilterRetweet": {
+    "message": "リツイート"
+  },
+  "contentStarChartHeroEyebrow": {
+    "message": "この投稿を運んでくれたすべての人へ"
+  },
+  "contentStarChartHeroTitle": {
+    "message": "ひとつひとつの光は、投稿を手渡した手。"
+  },
+  "contentStarChartLegendBoth": {
+    "message": "両方"
+  },
+  "contentStarChartLegendQuote": {
+    "message": "引用"
+  },
+  "contentStarChartLegendRT": {
+    "message": "リツイート"
+  },
+  "contentStarChartLoading": {
+    "message": "サポーターを読み込み中..."
+  },
+  "contentStarChartMenuLabel": {
+    "message": "サンクス・スターチャート"
+  },
+  "contentStarChartModuleNotLoaded": {
+    "message": "スターチャートを読み込めません — ページを再読み込みしてください"
+  },
+  "contentStarChartNoTweetFound": {
+    "message": "ツイートを特定できません"
+  },
+  "contentStarChartPeopleSectionTitle": {
+    "message": "サポーター"
+  },
+  "contentStarChartProgress": {
+    "message": "{{COUNT}} 名読み込み済み"
+  },
+  "contentStarChartRateLimited": {
+    "message": "レート制限のため {{SECONDS}} 秒待機中..."
+  },
+  "contentStarChartReset": {
+    "message": "ビューをリセット"
+  },
+  "contentStarChartRiverEmpty": {
+    "message": "引用ツイートはまだありません"
+  },
+  "contentStarChartRiverNext": {
+    "message": "次の引用"
+  },
+  "contentStarChartRiverPrev": {
+    "message": "前の引用"
+  },
+  "contentStarChartRiverTitle": {
+    "message": "引用ストリーム"
+  },
+  "contentStarChartSearchPlaceholder": {
+    "message": "名前 / ハンドルで検索..."
+  },
+  "contentStarChartStatQuotes": {
+    "message": "引用"
+  },
+  "contentStarChartStatRetweets": {
+    "message": "リツイート"
+  },
+  "contentStarChartStatSpan": {
+    "message": "引用期間"
+  },
+  "contentStarChartStatSupporters": {
+    "message": "サポーター"
+  },
+  "contentStarChartStatsSectionTitle": {
+    "message": "概要"
+  },
+  "contentStarChartTitle": {
+    "message": "サンクス・スターチャート"
+  },
+  "contentStarChartTitleLabel": {
+    "message": "ベロシティモニター"
+  },
+  "contentUpdateDismiss": {
+    "message": "了解"
+  },
+  "contentUpdateItemAiProviderBody": {
+    "message": "設定 → AI コメント生成でサービスを選択できます。X Grok のほか、OpenAI 互換 API、DeepSeek、OpenRouter、ローカル Ollama に対応しました。"
+  },
+  "contentUpdateItemAiProviderTitle": {
+    "message": "AI コメントサービス"
+  },
+  "contentUpdateItemBookmarkToolsBody": {
+    "message": "設定 → その他の機能で、ブックマークフォルダーメニューとブックマーク数表示を有効にできます。保存先の選択、保存場所の確認、タイムラインでの数表示に対応します。"
+  },
+  "contentUpdateItemBookmarkToolsTitle": {
+    "message": "ブックマーク機能を見つけやすく"
+  },
+  "contentUpdateItemFilterRulesBody": {
+    "message": "通常の Telegram 言及の誤判定を減らしつつ、返信やプロフィール文にある WeChat / Telegram 誘導広告パターンをより多く検出できるようになりました。"
+  },
+  "contentUpdateItemFilterRulesTitle": {
+    "message": "コンテンツフィルターを安定化"
+  },
+  "contentUpdateItemHotOnlyBody": {
+    "message": "ホットのみを有効にすると、基準未満の投稿はページから非表示になります。適用範囲は Popup またはフローティングパネル設定で選べます。"
+  },
+  "contentUpdateItemHotOnlyTitle": {
+    "message": "ホットのみ状態を明確化"
+  },
+  "contentUpdateItemReplyToolsBody": {
+    "message": "コメント時に Enter だけで返信を送信できる機能を追加しました。設定 → その他の機能 → Enter で返信を送信を有効にすると、返信欄で Command + Enter が不要になります。"
+  },
+  "contentUpdateItemReplyToolsTitle": {
+    "message": "Enter で返信を送信"
+  },
+  "contentUpdateSubtitle": {
+    "message": "今回の更新で見落としやすい変更点です："
+  },
+  "contentUpdateTitle": {
+    "message": "X Viral Monitor が更新されました"
+  },
+  "contentVelocity": {
+    "message": "流速"
+  },
+  "contentViews": {
+    "message": "表示回数"
+  },
+  "contentViralScore": {
+    "message": "バズ指数"
+  },
+  "extDescription": {
+    "message": "X 投稿の流速バッジ・長尺画像ビューア・Markdown コピー・サポーター星図・Grok 返信補助 — すべてローカル処理、データ収集なし。"
+  },
+  "extName": {
+    "message": "KEARS X Monitor · ローカル版"
+  },
+  "featureBadgeLabel": {
+    "message": "流速バッジ"
+  },
+  "featureBarkLabel": {
+    "message": "Bark 通知"
+  },
+  "featureBookmarkCountDesc": {
+    "message": "タイムライン上の各ツイートのブックマークボタン横にブックマーク数を表示します。"
+  },
+  "featureBookmarkCountTitle": {
+    "message": "🔖 ブックマーク数を表示"
+  },
+  "featureBookmarkFoldersDesc": {
+    "message": "ツイートのブックマークボタンにホバーして、フォルダー選択、保存先確認、新規作成ができます。X Premium が必要です。"
+  },
+  "featureBookmarkFoldersTitle": {
+    "message": "🔖 ブックマークフォルダーメニュー"
+  },
+  "featureColorCardLabel": {
+    "message": "カラーパレット"
+  },
+  "featureCopyMdDesc": {
+    "message": "X のネイティブ共有メニューの下部に「Markdown としてコピー」を追加し、本文・投稿者・リンク・日時を Markdown 形式でコピーします。"
+  },
+  "featureCopyMdLabel": {
+    "message": "Markdown としてコピー"
+  },
+  "featureCopyMdTitle": {
+    "message": "📋 投稿を Markdown としてコピー"
+  },
+  "featureLeaderboardColsHint": {
+    "message": "ドラッグで並べ替え · チェックで表示"
+  },
+  "featureLeaderboardDesc": {
+    "message": "現在のページで最も伸びている投稿を表示するドラッグ可能なフローティングパネルです。行をクリックすると投稿までスクロールします。"
+  },
+  "featureLeaderboardEdgeHideDesc": {
+    "message": "有効にすると、リーダーボードを画面端までドラッグして離したときに収納します。"
+  },
+  "featureLeaderboardEdgeHideTitle": {
+    "message": "端に隠す"
+  },
+  "featureLeaderboardLabel": {
+    "message": "ランキングパネル"
+  },
+  "featureLeaderboardResetDone": {
+    "message": "リセットしました。ページを更新してください。"
+  },
+  "featureLeaderboardResetPos": {
+    "message": "ランキング位置をリセット"
+  },
+  "featureLeaderboardShowTop": {
+    "message": "上位"
+  },
+  "featureLeaderboardTitle": {
+    "message": "📊 流速リーダーボード"
+  },
+  "featureLeaderboardTweets": {
+    "message": "件を表示"
+  },
+  "featureRateFilterLabel": {
+    "message": "流速フィルター"
+  },
+  "featureWebhookLabel": {
+    "message": "プライベートホット監視"
+  },
+  "flashAiProviderSaved": {
+    "message": "AI プロバイダー設定を保存しました"
+  },
+  "flashBadgeStyleSaved": {
+    "message": "バッジスタイルを保存しました ✓"
+  },
+  "flashBookmarkCountOff": {
+    "message": "ブックマーク数の表示を無効化"
+  },
+  "flashBookmarkCountOn": {
+    "message": "ブックマーク数の表示を有効化"
+  },
+  "flashBookmarkFoldersOff": {
+    "message": "ブックマークフォルダーメニューを無効化"
+  },
+  "flashBookmarkFoldersOn": {
+    "message": "ブックマークフォルダーメニューを有効化"
+  },
+  "flashColumnsSaved": {
+    "message": "列設定を保存しました ✓"
+  },
+  "flashCopyMdOff": {
+    "message": "Markdown コピーを無効化"
+  },
+  "flashCopyMdOn": {
+    "message": "Markdown コピーを有効化 ✓"
+  },
+  "flashGrokEnterReplyOff": {
+    "message": "Enter 送信を無効にしました"
+  },
+  "flashGrokEnterReplyOn": {
+    "message": "Enter 送信を有効にしました"
+  },
+  "flashGrokPromptReset": {
+    "message": "Grok プロンプトをリセットしました ✓"
+  },
+  "flashGrokPromptSaved": {
+    "message": "Grok プロンプトを保存しました ✓"
+  },
+  "flashGrokTempChatOff": {
+    "message": "一時チャットを無効にしました"
+  },
+  "flashGrokTempChatOn": {
+    "message": "一時チャットを有効にしました ✓"
+  },
+  "flashLeaderboardEdgeHideOff": {
+    "message": "端に隠す機能を無効化"
+  },
+  "flashLeaderboardEdgeHideOn": {
+    "message": "端に隠す機能を有効化 ✓"
+  },
+  "flashLeaderboardOff": {
+    "message": "リーダーボードを無効化"
+  },
+  "flashLeaderboardOn": {
+    "message": "リーダーボードを有効化 ✓"
+  },
+  "flashReset": {
+    "message": "リセットしました ✓"
+  },
+  "flashSaved": {
+    "message": "保存しました ✓"
+  },
+  "flashShowingTop": {
+    "message": "上位 $COUNT$ 件を表示 ✓",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "flashStarChartOff": {
+    "message": "スターチャートを無効化"
+  },
+  "flashStarChartOn": {
+    "message": "スターチャートを有効化"
+  },
+  "footerPoweredBy": {
+    "message": "Powered by"
+  },
+  "grokCustomTemplateName": {
+    "message": "テンプレート $N$",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "grokDefaultTemplateName": {
+    "message": "自然な返信"
+  },
+  "grokShortTemplateLabel": {
+    "message": "プロンプトテンプレート"
+  },
+  "grokTplNamePlaceholder": {
+    "message": "テンプレート名"
+  },
+  "grokTplSaved": {
+    "message": "保存しました"
+  },
+  "heroActivateExistingLink": {
+    "message": "既存ライセンスを有効化"
+  },
+  "heroFreeTagline": {
+    "message": "ほとんどの機能は無料で、一部の高度な機能だけが Pro です。"
+  },
+  "heroProActive": {
+    "message": "有効 · ご支援ありがとうございます"
+  },
+  "heroTrialDayOne": {
+    "message": "トライアル残り 1 日"
+  },
+  "heroTrialDaysLeft": {
+    "message": "トライアル残り $DAYS$ 日",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "hoverHint": {
+    "message": "バッジにホバーして表示数・いいね・リポスト・返信・ブックマーク・バズ指数を確認。"
+  },
+  "languageAuto": {
+    "message": "自動 / ブラウザに従う"
+  },
+  "languageEn": {
+    "message": "English"
+  },
+  "languageHint": {
+    "message": "ポップアップ、ページ上の表示、既定の Grok プロンプト言語を切り替えます。"
+  },
+  "languageJa": {
+    "message": "日本語"
+  },
+  "languageLabel": {
+    "message": "言語"
+  },
+  "languageZh": {
+    "message": "中文"
+  },
+  "popupColHandle": {
+    "message": "ユーザー名"
+  },
+  "popupColIcon": {
+    "message": "ティアアイコン"
+  },
+  "popupColPreview": {
+    "message": "投稿プレビュー"
+  },
+  "popupColRank": {
+    "message": "順位"
+  },
+  "popupColVelocity": {
+    "message": "流速"
+  },
+  "popupColViews": {
+    "message": "表示回数"
+  },
+  "popupGrokEnterReplyHint": {
+    "message": "有効にすると、Enter だけで返信を送信します。Shift/Command/Ctrl/Alt+Enter は従来どおり動作します。"
+  },
+  "popupGrokEnterReplyLabel": {
+    "message": "Enter で返信を送信"
+  },
+  "popupGrokPromptHint": {
+    "message": "指示だけ書けば十分です。[推文内容] と「各返信をコードブロックで囲む」指示は、無ければ自動で補われます。挿入位置を指定したいときだけ [推文内容] を書いてください。返信欄の AI 生成をクリックしてテンプレートを選び、生成後に Options から1件を選びます。"
+  },
+  "popupGrokPromptTitle": {
+    "message": "Grok コメントプロンプト"
+  },
+  "popupGrokTempChatLabel": {
+    "message": "一時チャットを使う（Grok 履歴を汚さない）"
+  },
+  "popupStarChartHint": {
+    "message": "ツイートの共有メニューにスターチャート生成項目を追加します。"
+  },
+  "popupStarChartLabel": {
+    "message": "サンクス・スターチャート"
+  },
+  "popupSubtitle": {
+    "message": "X 投稿のリアルタイム表示流速"
+  },
+  "proActErrFormat": {
+    "message": "ライセンスキーの形式が正しくありません。"
+  },
+  "proActErrGeneric": {
+    "message": "有効化失敗: $ERROR$",
+    "placeholders": {
+      "ERROR": {
+        "content": "$1"
+      }
+    }
+  },
+  "proActErrWorkerUnset": {
+    "message": "ライセンスプロキシ未設定 — サポートにご連絡ください。"
+  },
+  "proActivateBtn": {
+    "message": "有効化"
+  },
+  "proActivateLabel": {
+    "message": "購入済みですか? ライセンスキーを入力:"
+  },
+  "proActivatePlaceholder": {
+    "message": "creem-XXXXX..."
+  },
+  "proActivatedField": {
+    "message": "有効化日"
+  },
+  "proActivatedOk": {
+    "message": "ライセンスを有効化しました。x.com を再読み込みしてください。"
+  },
+  "proActivating": {
+    "message": "有効化中…"
+  },
+  "proBannerFree": {
+    "message": "無料版"
+  },
+  "proBannerPro": {
+    "message": "Pro 有効"
+  },
+  "proBannerTrial": {
+    "message": "トライアル — 残り $DAYS$ 日",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "proBannerTrialOne": {
+    "message": "トライアル — 残り 1 日"
+  },
+  "proDeactivateBtn": {
+    "message": "無効化"
+  },
+  "proDeactivateErr": {
+    "message": "無効化に失敗しました。"
+  },
+  "proDeactivatedOk": {
+    "message": "無効化しました。"
+  },
+  "proDeactivating": {
+    "message": "無効化中…"
+  },
+  "proExpiresField": {
+    "message": "更新日"
+  },
+  "proFreeBody": {
+    "message": "流速バッジ、ランキング、ブックマーク数、長尺画像閲覧、画像表示の強化、コンテンツフィルター、Grok 補助、Markdown コピー、ブックマークフォルダー機能は無料で使えます。"
+  },
+  "proFreeTitle": {
+    "message": "無料で使える機能"
+  },
+  "proLicenseField": {
+    "message": "ライセンス"
+  },
+  "proManageBtn": {
+    "message": "サブスクリプション管理"
+  },
+  "proNudgeTrialEnd": {
+    "message": "トライアル残り $DAYS$ 日 — Pro にアップグレードしてフィルタを継続。",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "proNudgeTrialEndOne": {
+    "message": "トライアル残り 1 日 — Pro にアップグレードしてフィルタを継続。"
+  },
+  "proScopeBody": {
+    "message": "Pro は一部の高度な追加機能向けです。現在は主に流速フィルターを有効化します。対象範囲はバージョンで変わる可能性があるため、最新情報は公式サイトを確認してください。"
+  },
+  "proScopeTitle": {
+    "message": "Pro とは"
+  },
+  "proWebsiteLink": {
+    "message": "サイトの説明を見る"
+  },
+  "rfAbsoluteViews": {
+    "message": "総表示数 ≥"
+  },
+  "rfEnabled": {
+    "message": "低流速の投稿を非表示にする"
+  },
+  "rfLockedHint": {
+    "message": "Pro にアップグレードして流速フィルターを解放。"
+  },
+  "rfLongLegend": {
+    "message": "X Articles 長文 — いずれかが閾値超なら表示"
+  },
+  "rfRatePerMin": {
+    "message": "views / 分 ≥"
+  },
+  "rfReset": {
+    "message": "デフォルト"
+  },
+  "rfResetOk": {
+    "message": "リセット ✓"
+  },
+  "rfRuleHint": {
+    "message": "ルール: (views/min > 速度閾値) または (総表示数 > 絶対閾値) いずれか成立で表示, それ以外は非表示。"
+  },
+  "rfSave": {
+    "message": "保存"
+  },
+  "rfSavedOk": {
+    "message": "保存しました ✓"
+  },
+  "rfScopeHome": {
+    "message": "ホーム"
+  },
+  "rfScopeLegend": {
+    "message": "スコープ"
+  },
+  "rfScopeList": {
+    "message": "リスト"
+  },
+  "rfScopeProfile": {
+    "message": "プロフィール"
+  },
+  "rfScopeStatus": {
+    "message": "投稿詳細"
+  },
+  "rfShortLegend": {
+    "message": "短い投稿 — いずれかが閾値超なら表示"
+  },
+  "rfSubLong": {
+    "message": "長文 (X Article)"
+  },
+  "rfSubShort": {
+    "message": "短い投稿"
+  },
+  "rfTitle": {
+    "message": "流速フィルター (Pro)"
+  },
+  "tabAbout": {
+    "message": "情報"
+  },
+  "tabAi": {
+    "message": "AI 返信"
+  },
+  "tabFilter": {
+    "message": "フィルター"
+  },
+  "tabLeaderboard": {
+    "message": "ランキング"
+  },
+  "tabPro": {
+    "message": "ローカル"
+  },
+  "themeFollowSystem": {
+    "message": "システムに従う"
+  },
+  "themeLabel": {
+    "message": "テーマ"
+  },
+  "themeSwitchToDark": {
+    "message": "ダークに切替"
+  },
+  "themeSwitchToLight": {
+    "message": "ライトに切替"
+  },
+  "thresholdTrending": {
+    "message": "🚀 上昇中のしきい値"
+  },
+  "thresholdViral": {
+    "message": "🔥 バズのしきい値"
+  },
+  "tierNormal": {
+    "message": "通常"
+  },
+  "tierTrending": {
+    "message": "上昇中"
+  },
+  "tierViral": {
+    "message": "バズ中"
+  },
+  "toastM2Hint": {
+    "message": "v1.8.0 で公開予定"
+  }
+}

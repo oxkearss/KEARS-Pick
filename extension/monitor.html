@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>经典 X Monitor · KEARS Pick</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f9;--paper:#ffffff;--text:#0f1419;--line:rgba(15,20,25,.10);--muted:#536471;--primary:#8b6114;--accent:#c59741;--accent-ink:#141416;--tint:rgba(197,151,65,.13)}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0e12;--paper:#14171d;--text:#e7e9ea;--line:rgba(255,255,255,.10);--muted:#8b98a5;--primary:#e8c475;--tint:rgba(197,151,65,.18)}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg);font:14px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}
+main{width:min(970px,93%);margin:36px auto}
+header,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header{font-size:16px;margin-bottom:24px}
+header img{border-radius:8px;display:block}
+header span{margin-left:auto;font-size:12px;font-weight:600;color:var(--primary)}
+.grid{display:grid;grid-template-columns:minmax(300px,1fr) minmax(360px,1.23fr);gap:20px;align-items:start}
+article,iframe{background:var(--paper);border-radius:20px;border:1px solid var(--line);width:100%}
+article{padding:20px 22px;margin-bottom:15px}
+iframe{height:min(865px,83vh);min-height:540px}
+h1,h2,p{margin:0 0 10px}
+h1{font-size:22px;font-weight:740;letter-spacing:-.45px}
+h2{font-size:15.5px;font-weight:680}
+p,small{color:var(--muted)}
+small{display:block;margin-top:8px}
+details{padding:8px 0}
+summary{cursor:pointer;font-weight:600}
+button,select{padding:8px 14px;border-radius:9999px;background:var(--paper);color:var(--text);font:inherit;font-weight:560;border:1px solid var(--line);cursor:pointer;max-width:100%;transition:background .14s ease,border-color .14s ease,color .14s ease,filter .14s ease}
+button:hover{background:var(--tint);border-color:rgba(197,151,65,.45);color:var(--primary)}
+button.main{background:var(--accent);border-color:transparent;color:var(--accent-ink);font-weight:630;box-shadow:inset 0 1px 0 rgba(255,255,255,.26)}
+button.main:hover{background:var(--accent);color:var(--accent-ink);filter:brightness(1.06)}
+button:disabled{opacity:.5}
+#notice{color:var(--primary);margin-top:12px;font-weight:560}
+#notice:empty{display:none}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+@media(max-width:740px){.grid{display:block}main{margin:16px auto}}
+</style>
+<main><header><img width="28" height="28" src="icons/48.png" alt="K"><b>KEARS Pick</b><span id="state"></span></header>
+<div class="grid"><div>
+<article><h1>经典 X Monitor</h1>
+<p>默认已在每条帖子右上角显示流速。需要旧版悬浮榜、长图阅读、内容过滤、书签工具、感谢星图或 AI 评论时，在这里开启经典模式。</p>
+<p>请先停用独立的 X Monitor，再开启经典模式并刷新 X。切换模式不会删除本机素材或分组。</p>
+<button id="mode" class="main" disabled>正在检查</button>
+<p id="notice" role="status"></p>
+<small>经典模式会在 x.com 和 pro.x.com 上加载原版页面脚本，读取页面返回的数据。原版徽章可用时，Pick 自动让位。旧版完整菜单使用右侧的设置，默认模式的流速门槛在发帖旁的 ＋ → 更多 → 设置里调整。</small></article>
+<article><h2>迁移显示偏好</h2>
+<p>导入的门槛、徽章样式和榜单显示仅用于经典模式。流速过滤参数会保留，过滤默认关闭。使用默认设置可跳过此步。</p>
+<div class="row"><button id="import">导入旧版设置</button><button id="export">导出经典设置</button></div>
+<input type="file" id="source" hidden accept=".json">
+<small>旧版 1.18.17 可用安装包内的偏好导出工具生成 JSON，步骤见安装说明。</small><br><small id="migration"></small></article>
+<article><details><summary>可选的 AI 服务权限</summary>
+<p>使用 X 自带的 Grok 无需在这里授权。仅在使用其他服务时，单独允许对应的域名。选择服务及配置模型后，生成评论可能把帖子内容发送给该服务。</p>
+<div class="row"><select id="origin" aria-label="服务域名"></select><button id="allow">允许访问</button></div>
+<small id="auth"></small></details>
+<small>基于本机 KEARS X Monitor 1.18.17 与 Icy-Cat 的 MIT 版本。<a href="monitor/LICENSE">许可证</a></small></article>
+</div><iframe id="panel" title="X Monitor 设置" src="monitor/popup.html"></iframe></div></main>
+<script src="classic-config.js"></script><script src="transfer.js"></script><script src="monitor.js"></script></html>

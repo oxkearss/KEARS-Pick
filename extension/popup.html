@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>KEARS Pick</title>
+<style>
+:root{color-scheme:light dark;--bg:#ffffff;--surface:#f6f7f9;--ink:#0f1419;--sub:#536471;--edge:rgba(15,20,25,.10);--accent:#c59741;--tint:rgba(197,151,65,.13);--accent-text:#8b6114}
+@media(prefers-color-scheme:dark){:root{--bg:#101216;--surface:#181b21;--ink:#e7e9ea;--sub:#8b98a5;--edge:rgba(255,255,255,.10);--tint:rgba(197,151,65,.18);--accent-text:#e8c475}}
+*{box-sizing:border-box}
+body{margin:0;width:236px;padding:10px;color:var(--ink);background:var(--bg);font:13px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}
+header{display:flex;align-items:center;gap:9px;padding:6px 8px 10px;margin-bottom:4px;border-bottom:1px solid var(--edge);font-size:14.5px;letter-spacing:-.3px}
+header img{border-radius:7px;display:block}
+header b{font-weight:720}
+header span{font-weight:520;color:var(--sub)}
+button,a{display:flex;align-items:center;justify-content:space-between;text-decoration:none;border:none;border-radius:11px;padding:8px 11px;font:inherit;font-weight:540;color:inherit;cursor:pointer;width:100%;background:transparent;transition:background .14s ease,color .14s ease}
+button:hover,a:hover{background:var(--tint);color:var(--accent-text)}
+button:after{content:"›";color:var(--sub);font-size:16px;line-height:1;opacity:.65}
+button:hover:after{color:var(--accent-text);opacity:1}
+footer{border-top:1px solid var(--edge);margin:8px 4px 0;padding:8px 6px 2px;color:var(--sub);font-size:12px}
+footer a{padding:5px 0;color:var(--accent-text);font-weight:580;justify-content:flex-start}
+footer a:hover{background:transparent;text-decoration:underline}
+p{margin:0}
+</style>
+<header><img width="24" height="24" src="icons/48.png" alt="K"><b>KEARS <span>Pick</span></b></header>
+<button data-go="rank">本页流速榜</button><button data-go="reader">网格阅读</button><button data-go="saved">本机收藏</button><button data-go="library">素材库</button><button data-go="groups">本地分组</button><button data-go="people">关注与粉丝</button><button data-go="stars">特别关注</button><button data-go="settings">设置</button>
+<button data-go="classic">经典 X Monitor ↗</button><footer><p id="hint">安装后请刷新 X 页面。</p><a href="https://x.com/home" target="_blank" rel="noopener">打开 X 首页 ↗</a></footer>
+<script src="popup.js"></script></html>

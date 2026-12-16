@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>素材库 · KEARS Pick</title><style>
+:root{color-scheme:light dark;--paper:#ffffff;--bg:#f6f7f9;--surface:#eff2f5;--ink:#0f1419;--sub:#536471;--line:rgba(15,20,25,.10);--accent:#c59741;--accent-ink:#141416;--accent-text:#8b6114;--tint:rgba(197,151,65,.13)}
+@media(prefers-color-scheme:dark){:root{--paper:#14171d;--bg:#0c0e12;--surface:#1c2028;--ink:#e7e9ea;--line:rgba(255,255,255,.10);--sub:#8b98a5;--accent-text:#e8c475;--tint:rgba(197,151,65,.18)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:14.5px/1.62 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+main{width:min(760px,92%);margin:5vh auto 80px}
+header,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{margin-bottom:26px}
+header img{border-radius:8px;display:block}
+h1{letter-spacing:-.7px;font-size:28px;font-weight:740;margin:0}
+h2{margin:0;font-size:16px;font-weight:660}
+.grow{flex:1;min-width:0}
+section,article{border-radius:20px;border:1px solid var(--line);background:var(--paper);margin:12px 0;padding:20px 22px}
+button,input{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:9999px;padding:8px 16px;cursor:pointer;transition:background .14s ease,border-color .14s ease,filter .14s ease,transform .12s ease}
+button:hover{background:var(--tint);border-color:rgba(197,151,65,.45);color:var(--accent-text)}
+input{cursor:text;width:100%;margin:10px 0;background:var(--surface);border-color:transparent;padding:10px 16px}
+input:focus{outline:none;background:var(--paper);border-color:var(--accent);box-shadow:0 0 0 3px rgba(197,151,65,.16)}
+button.primary{background:var(--accent);border-color:transparent;color:var(--accent-ink);font-weight:630;box-shadow:inset 0 1px 0 rgba(255,255,255,.26)}
+button.primary:hover{background:var(--accent);color:var(--accent-ink);filter:brightness(1.06)}
+button:active{transform:scale(.97)}
+button:disabled{opacity:.5;transform:none}
+button[hidden]{display:none}
+p{overflow-wrap:anywhere;white-space:pre-wrap;margin:6px 0}
+small,.sub{color:var(--sub);font-size:13px}
+a,#status{color:var(--accent-text);text-decoration:none;font-weight:560}
+a:hover{text-decoration:underline}
+#preview{max-height:180px;overflow:auto}
+.path{font:12px/1.7 ui-monospace,SFMono-Regular,monospace;color:var(--sub)}
+#status:empty{display:none}
+</style>
+<main><header><img src="icons/48.png" width="28" height="28" alt="K"><strong class="grow">KEARS Pick</strong><small id="account"></small></header>
+<h1>素材库</h1><p class="sub">每篇帖子一个文件夹，包含 Markdown 正文和本地图片。</p>
+<section><div class="row"><h2 class="grow" id="folder">选择本地文件夹</h2><button id="choose" class="primary">选择文件夹</button><button class="primary" id="grant" hidden>允许写入</button></div>
+<p class="sub" id="location"></p><p id="preview"></p><p id="status" role="status"></p></section>
+<input type="search" aria-label="搜索已保存的帖子" placeholder="搜索作者、正文摘要或帖子 ID" id="query">
+<div id="items"></div></main>
+<script src="core.js"></script><script src="archive.js"></script><script src="library.js"></script></html>

@@ -1,0 +1,3 @@
+KEARS X Monitor 1.18.17 · KEARS Local 1, based on X Viral Monitor by Icy-Cat.
+https://github.com/Icy-Cat/x-viral-monitor
+MIT license included in LICENSE. Adaptations for Pick: local-only preferences, relative paths and branding, opt-in registration, bundled rules by default, optional service permissions. Pick uses the same velocity and score calculations.

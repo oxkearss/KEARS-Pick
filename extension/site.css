@@ -1,0 +1,133 @@
+[data-kd-mask]{filter:blur(10px)!important;pointer-events:none!important;user-select:none!important}
+[data-kd-quiet] [data-testid="AppTabBar_Notifications_Link"] [data-testid="notificationIndicator"],
+[data-kd-quiet] [data-testid="AppTabBar_Notifications_Link"] [aria-label]:not(svg),
+[data-kd-quiet] [data-testid="AppTabBar_Notifications_Link"] svg + div{visibility:hidden!important}
+[data-kd-filtered] > :not(kears-reveal){display:none!important}
+kears-reveal{display:block;padding:8px 16px;border-bottom:1px solid rgba(137,149,162,.16)}
+kears-action{display:inline-flex;align-items:center;vertical-align:middle;position:relative;z-index:2;margin:2px 4px}
+[data-kd-native]{outline:2px solid #c59741!important;outline-offset:-2px!important;border-radius:10px}
+article[data-pick-located]{box-shadow:inset 3px 0 #c59741;background-color:rgba(197,151,65,.08)!important}
+
+/* Quiet hairline-aligned tweet action strip */
+kears-tools{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  justify-content:flex-start;
+  gap:2px 6px;
+  margin:6px 0 0;
+  padding:4px 0 0;
+  border-top:1px solid var(--pick-line,rgba(15,20,25,.06));
+  max-width:100%;
+  min-width:0;
+  align-self:stretch;
+  opacity:.82;
+  transition:opacity .15s ease;
+}
+article:hover kears-tools,kears-tools:focus-within{opacity:1}
+kears-tools[night],kears-article-tools[night]{
+  --pick-secondary:#8b98a5;
+  --pick-line:rgba(255,255,255,.07);
+  --pick-accent:#e6be6c;
+  --pick-tint:rgba(230,190,108,.14);
+  --pick-star:#f0c76e;
+}
+kears-tools kears-action{margin:0;flex:none}
+@media(max-width:540px){kears-tools{gap:1px 3px;margin-top:4px}}
+
+kears-article-tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;max-width:100%}
+kears-article-tools kears-action{margin:0}
+kears-article-tools [data-tool=location]{margin-inline-start:auto}
+
+kears-star{display:inline-flex;align-self:center;align-items:center;vertical-align:middle;flex:0 0 auto;margin:0 8px 0 0;position:relative;z-index:2}
+kears-star[data-push-right="1"]{margin-inline-start:auto;align-self:flex-start;margin-top:1px}
+[data-testid=UserName]>kears-star,[data-testid=HoverCard]>kears-star{align-self:flex-start}
+[data-testid=UserName]>kears-action{margin:4px 0 0 0}
+
+/* Inline timeline bookmark count matching X native action bar metrics */
+kears-bm-count{
+  display:inline-flex;
+  align-items:center;
+  padding-inline-start:4px;
+  font:400 13px/16px -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-variant-numeric:tabular-nums;
+  color:inherit;
+  pointer-events:none;
+  white-space:nowrap;
+  user-select:none;
+}
+
+/* Restored native-style timeline view count when X hides views from the action bar */
+kears-view-count{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  flex:1 0 auto;
+  padding-inline-end:8px;
+  color:rgb(83,100,113);
+}
+kears-view-count > a{
+  display:inline-flex;
+  align-items:center;
+  min-height:20px;
+  color:inherit;
+  text-decoration:none;
+  font:400 13px/16px -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+  cursor:pointer;
+  transition:color .16s ease;
+}
+kears-view-count .kears-view-ico{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  width:18.75px;
+  height:18.75px;
+  flex:none;
+}
+kears-view-count .kears-view-ico::before{
+  content:"";
+  position:absolute;
+  inset:-8px;
+  border-radius:9999px;
+  background:transparent;
+  transition:background-color .16s ease;
+}
+kears-view-count .kears-view-num{
+  padding-inline:4px 0;
+  line-height:16px;
+}
+kears-view-count > a:hover,
+kears-view-count > a:focus-visible{
+  color:rgb(29,155,240);
+  outline:none;
+}
+kears-view-count > a:hover .kears-view-ico::before,
+kears-view-count > a:focus-visible .kears-view-ico::before{
+  background:rgba(29,155,240,.1);
+}
+
+/* Keep composer attachment remove controls strictly unobstructed */
+[data-testid="attachments"] button[aria-label]{position:relative;z-index:3;pointer-events:auto!important}
+
+/* Keep virtual list rows measurable while X recalculates positions */
+[data-testid=primaryColumn] [data-testid=UserCell][data-pick-omit]{height:1px!important;min-height:0!important;max-height:1px!important;overflow:hidden!important;visibility:hidden!important;pointer-events:none!important;margin:0!important;padding:0!important}
+
+[data-pick-feedback]{
+  display:inline-flex!important;
+  align-self:center!important;
+  align-items:center!important;
+  background:var(--pick-bg)!important;
+  border-radius:9999px!important;
+  padding:2px 8px!important;
+  margin-inline-start:6px!important;
+  white-space:nowrap!important;
+  line-height:1.35!important;
+  letter-spacing:.1px!important;
+}
+[data-pick-feedback],[data-pick-feedback] span{
+  color:var(--pick-ink)!important;
+  font:620 11.5px/1.35 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif!important;
+}

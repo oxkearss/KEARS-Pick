@@ -1,0 +1,1083 @@
+{
+  "aboutShowUpdateNotes": {
+    "message": "Show update notes"
+  },
+  "aboutShowUpdateNotesNoTab": {
+    "message": "Open an X page first, then try the update popup again."
+  },
+  "aboutShowUpdateNotesSent": {
+    "message": "Opened the update popup on the current X page."
+  },
+  "aboutUpdatesDesc": {
+    "message": "Open the latest update popup on the current X page."
+  },
+  "aboutUpdatesTitle": {
+    "message": "Update notes"
+  },
+  "accLeaderboard": {
+    "message": "Leaderboard & badges"
+  },
+  "accOther": {
+    "message": "Other features & settings"
+  },
+  "accPro": {
+    "message": "License / Pro"
+  },
+  "accRateFilter": {
+    "message": "Velocity filter"
+  },
+  "accRateFilterSub": {
+    "message": "Pro"
+  },
+  "activateTitle": {
+    "message": "Activate existing license"
+  },
+  "advAppearanceTitle": {
+    "message": "Appearance"
+  },
+  "advBadgeThresholdsTitle": {
+    "message": "Badge thresholds & style"
+  },
+  "advGrokShortTitle": {
+    "message": "AI reply — prompt templates"
+  },
+  "advLeaderboardTitle": {
+    "message": "Leaderboard details"
+  },
+  "advOtherFeaturesTitle": {
+    "message": "Other features"
+  },
+  "aiApiKeyLabel": {
+    "message": "API Key"
+  },
+  "aiBaseUrlLabel": {
+    "message": "Base URL"
+  },
+  "aiCheckLoginStatus": {
+    "message": "Check Grok readiness"
+  },
+  "aiGenerationSettingsTitle": {
+    "message": "Generation settings"
+  },
+  "aiModelLabel": {
+    "message": "Model"
+  },
+  "aiPlatformLabel": {
+    "message": "Platform"
+  },
+  "aiProviderHint": {
+    "message": "Cloud providers send tweet context to the selected AI service. Ollama runs on your local machine."
+  },
+  "aiProviderHintCloud": {
+    "message": "Cloud providers send tweet text and reply context to the selected AI service."
+  },
+  "aiProviderHintGrok": {
+    "message": "X Grok uses your current X login state. No API key is needed."
+  },
+  "aiProviderHintOllama": {
+    "message": "Ollama runs locally. Make sure Ollama is running and the model has been downloaded."
+  },
+  "aiProviderLabel": {
+    "message": "Provider"
+  },
+  "aiProviderOllama": {
+    "message": "Ollama"
+  },
+  "aiProviderOllamaDesc": {
+    "message": "Local model service"
+  },
+  "aiProviderOpenAICompatible": {
+    "message": "OpenAI compatible"
+  },
+  "aiProviderOpenAICompatibleDesc": {
+    "message": "OpenAI, DeepSeek, OpenRouter"
+  },
+  "aiProviderTitle": {
+    "message": "AI comment provider"
+  },
+  "aiProviderXGrok": {
+    "message": "X Grok"
+  },
+  "aiProviderXGrokDesc": {
+    "message": "Use the current X session"
+  },
+  "aiReplyCountLabel": {
+    "message": "Replies"
+  },
+  "aiServiceConfigTitle": {
+    "message": "Service configuration"
+  },
+  "aiTestConnection": {
+    "message": "Test connection"
+  },
+  "aiTestFailed": {
+    "message": "Connection test failed"
+  },
+  "aiTestOk": {
+    "message": "Connection test passed"
+  },
+  "aiTestRunning": {
+    "message": "Testing connection..."
+  },
+  "badgeStyleInlineClassic": {
+    "message": "Inline classic"
+  },
+  "badgeStyleLabel": {
+    "message": "🏷️ Badge style"
+  },
+  "badgeStylePillSolid": {
+    "message": "Pill solid"
+  },
+  "btnAdd": {
+    "message": "Add"
+  },
+  "btnBack": {
+    "message": "Back"
+  },
+  "btnCancel": {
+    "message": "Cancel"
+  },
+  "btnConfigure": {
+    "message": "Configure →"
+  },
+  "btnDelete": {
+    "message": "Delete"
+  },
+  "btnReset": {
+    "message": "Reset"
+  },
+  "btnResetTemplates": {
+    "message": "Restore default templates"
+  },
+  "btnSave": {
+    "message": "Save"
+  },
+  "btnSaved": {
+    "message": "Saved"
+  },
+  "cardFreeFeaturesTitle": {
+    "message": "Free features"
+  },
+  "cardProFeaturesSub": {
+    "message": "A few advanced extras"
+  },
+  "cardProFeaturesTitle": {
+    "message": "Pro features"
+  },
+  "cfAddRule": {
+    "message": "Add rule"
+  },
+  "cfAllRulesTitle": {
+    "message": "All rules"
+  },
+  "cfAutoSaved": {
+    "message": "Auto-saved"
+  },
+  "cfBlacklistHandles": {
+    "message": "Blocked handles"
+  },
+  "cfBuiltinRule": {
+    "message": "Built-in"
+  },
+  "cfCustomEmpty": {
+    "message": "No custom rules yet."
+  },
+  "cfCustomRule": {
+    "message": "Custom"
+  },
+  "cfCustomTitle": {
+    "message": "Custom rules"
+  },
+  "cfDeleteRule": {
+    "message": "Delete rule"
+  },
+  "cfEnabled": {
+    "message": "Hide adult / ad / funnel replies"
+  },
+  "cfLevel": {
+    "message": "Filter strength"
+  },
+  "cfLevelLight": {
+    "message": "Light"
+  },
+  "cfLevelStandard": {
+    "message": "Standard"
+  },
+  "cfLevelStrict": {
+    "message": "Strict"
+  },
+  "cfLockedHint": {
+    "message": "Content filtering is free. You can enable it here."
+  },
+  "cfNoRules": {
+    "message": "No rules."
+  },
+  "cfRuleCounts": {
+    "message": "$COUNT$ built-in rules active, $CUSTOM$ custom.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1"
+      },
+      "CUSTOM": {
+        "content": "$2"
+      }
+    }
+  },
+  "cfRuleHint": {
+    "message": "Rules run locally in your browser. Nothing is uploaded. Whitelist runs first, then hard rules and severity thresholds."
+  },
+  "cfRulesDaysAgo": {
+    "message": "$N$d ago",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfRulesHoursAgo": {
+    "message": "$N$h ago",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfRulesJustNow": {
+    "message": "just now"
+  },
+  "cfRulesMinutesAgo": {
+    "message": "$N$m ago",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfRulesRefresh": {
+    "message": "Check for updates"
+  },
+  "cfRulesRefreshErr": {
+    "message": "Fetch failed, please retry later."
+  },
+  "cfRulesRefreshOk": {
+    "message": "Rules updated."
+  },
+  "cfRulesRefreshing": {
+    "message": "Fetching…"
+  },
+  "cfRulesSourceBundled": {
+    "message": "Rules source: bundled"
+  },
+  "cfRulesSourceRemote": {
+    "message": "Rules source: remote · updated $AGO$",
+    "placeholders": {
+      "AGO": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfScopeHint": {
+    "message": "Only applies to reply areas on tweet detail pages. Home, search, profiles, and the main tweet are not filtered."
+  },
+  "cfTitle": {
+    "message": "Content filter"
+  },
+  "cfValue": {
+    "message": "Keyword / regex / domain"
+  },
+  "cfWhitelistDomains": {
+    "message": "Whitelisted domains"
+  },
+  "cfWhitelistFollowing": {
+    "message": "Always allow accounts you follow"
+  },
+  "cfWhitelistHandles": {
+    "message": "Whitelisted handles"
+  },
+  "cfWhitelistTitle": {
+    "message": "Whitelist / blacklist settings"
+  },
+  "chipComingSoon": {
+    "message": "Coming soon"
+  },
+  "chipEnabled": {
+    "message": "Enabled"
+  },
+  "chipTierFree": {
+    "message": "Free"
+  },
+  "chipTierPro": {
+    "message": "Pro"
+  },
+  "chipTierTrial": {
+    "message": "Trial"
+  },
+  "chipTrialDays": {
+    "message": "$DAYS$ days left",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "chipTrialOne": {
+    "message": "1 day left"
+  },
+  "comingListTitle": {
+    "message": "Coming in v1.8.0"
+  },
+  "communityDevBadge": {
+    "message": "KEARS Local Build"
+  },
+  "communityDevSub": {
+    "message": "Local features are enabled. No membership, activation, or trial expiration. Based on X Viral Monitor (MIT)."
+  },
+  "contentBookmarkMenuCheckFailed": {
+    "message": "Couldn’t check current folder. Click a folder to retry."
+  },
+  "contentBookmarkMenuChecking": {
+    "message": "Checking current folder…"
+  },
+  "contentBookmarkMenuInFolder": {
+    "message": "In folder:"
+  },
+  "contentBookmarkMenuLoadFailed": {
+    "message": "Failed to load folders. X Premium may be required."
+  },
+  "contentBookmarkMenuLoadingFolders": {
+    "message": "Loading bookmark folders…"
+  },
+  "contentBookmarkMenuNewFolderPlaceholder": {
+    "message": "+ New folder (Enter)"
+  },
+  "contentBookmarkMenuNoFolders": {
+    "message": "No folders yet"
+  },
+  "contentBookmarkMenuNotInAny": {
+    "message": "Not in any folder"
+  },
+  "contentBookmarks": {
+    "message": "Bookmarks"
+  },
+  "contentCopyMdAttribution": {
+    "message": "via X Viral Monitor"
+  },
+  "contentCopyMdCopyFailed": {
+    "message": "Copy failed"
+  },
+  "contentCopyMdDone": {
+    "message": "Copied!"
+  },
+  "contentCopyMdLabel": {
+    "message": "Copy as Markdown"
+  },
+  "contentCopyMdNoTweetFound": {
+    "message": "No tweet found"
+  },
+  "contentCopyTweetCommentsDone": {
+    "message": "Tweet and comments copied!"
+  },
+  "contentCopyTweetCommentsHeading": {
+    "message": "Comments"
+  },
+  "contentCopyTweetCommentsLabel": {
+    "message": "Copy tweet and comments"
+  },
+  "contentFallbackTweetLabel": {
+    "message": "tweet"
+  },
+  "contentLbHotActiveNotice": {
+    "message": "Hot only is on. Posts below the threshold are hidden."
+  },
+  "contentLbHotDetails": {
+    "message": "View Pro scope"
+  },
+  "contentLbHotEnabledToast": {
+    "message": "Hot only is on: posts that do not meet the hot-post threshold will be removed from this page."
+  },
+  "contentLbHotOnly": {
+    "message": "Hot only"
+  },
+  "contentLbHotOpenSite": {
+    "message": "Open website"
+  },
+  "contentLbHotProSub": {
+    "message": "Hide low-views tweets, keep what's actually spreading"
+  },
+  "contentLbHotProTitle": {
+    "message": "Velocity filter is a Pro feature"
+  },
+  "contentLbHotScopeCurrent": {
+    "message": "Current"
+  },
+  "contentLbHotScopeHome": {
+    "message": "Home / For you"
+  },
+  "contentLbHotScopeList": {
+    "message": "Lists"
+  },
+  "contentLbHotScopeProfile": {
+    "message": "Profiles"
+  },
+  "contentLbHotScopeStatus": {
+    "message": "Post detail"
+  },
+  "contentLbHotScopeTitle": {
+    "message": "Applies to"
+  },
+  "contentLeaderboardBackToPrevious": {
+    "message": "Return to previous scroll position"
+  },
+  "contentLeaderboardClose": {
+    "message": "Close leaderboard"
+  },
+  "contentLeaderboardCloseSettings": {
+    "message": "Close settings"
+  },
+  "contentLeaderboardColumns": {
+    "message": "Visible columns"
+  },
+  "contentLeaderboardDragToMove": {
+    "message": "Drag to move"
+  },
+  "contentLeaderboardEdgeHide": {
+    "message": "Hide at edge"
+  },
+  "contentLeaderboardEdgeShow": {
+    "message": "Expand"
+  },
+  "contentLeaderboardSettings": {
+    "message": "Open leaderboard settings"
+  },
+  "contentLeaderboardSettingsAutoSave": {
+    "message": "Changes are saved automatically and apply to this page immediately."
+  },
+  "contentLeaderboardSettingsPanelTitle": {
+    "message": "Leaderboard settings"
+  },
+  "contentLeaderboardTitle": {
+    "message": "Hot on this page"
+  },
+  "contentLeaderboardTotalViews": {
+    "message": "Total views"
+  },
+  "contentLikes": {
+    "message": "Likes"
+  },
+  "contentPosted": {
+    "message": "Posted"
+  },
+  "contentReplies": {
+    "message": "Replies"
+  },
+  "contentRetweets": {
+    "message": "Retweets"
+  },
+  "contentStarChartAttribution": {
+    "message": "via X Viral Monitor"
+  },
+  "contentStarChartClose": {
+    "message": "Close"
+  },
+  "contentStarChartDone": {
+    "message": "Done — {{COUNT}} supporters"
+  },
+  "contentStarChartDoneTruncated": {
+    "message": "Done — {{COUNT}} supporters (capped, more available)"
+  },
+  "contentStarChartEmpty": {
+    "message": "No supporters found for this tweet"
+  },
+  "contentStarChartError": {
+    "message": "Could not load supporters: {{REASON}}"
+  },
+  "contentStarChartFilterAll": {
+    "message": "All"
+  },
+  "contentStarChartFilterBoth": {
+    "message": "Both"
+  },
+  "contentStarChartFilterQuote": {
+    "message": "Quote"
+  },
+  "contentStarChartFilterRetweet": {
+    "message": "Retweet"
+  },
+  "contentStarChartHeroEyebrow": {
+    "message": "THANK YOU FOR CARRYING THIS POST FURTHER"
+  },
+  "contentStarChartHeroTitle": {
+    "message": "Every light is a hand passing the post along."
+  },
+  "contentStarChartLegendBoth": {
+    "message": "Both"
+  },
+  "contentStarChartLegendQuote": {
+    "message": "Quote"
+  },
+  "contentStarChartLegendRT": {
+    "message": "Retweet"
+  },
+  "contentStarChartLoading": {
+    "message": "Loading supporters..."
+  },
+  "contentStarChartMenuLabel": {
+    "message": "Thank-You Star Chart"
+  },
+  "contentStarChartModuleNotLoaded": {
+    "message": "Star chart not available — please reload the page"
+  },
+  "contentStarChartNoTweetFound": {
+    "message": "Could not identify the tweet"
+  },
+  "contentStarChartPeopleSectionTitle": {
+    "message": "Supporters"
+  },
+  "contentStarChartProgress": {
+    "message": "{{COUNT}} supporters loaded"
+  },
+  "contentStarChartRateLimited": {
+    "message": "Hit rate limit, waiting {{SECONDS}}s..."
+  },
+  "contentStarChartReset": {
+    "message": "Reset view"
+  },
+  "contentStarChartRiverEmpty": {
+    "message": "No quotes yet"
+  },
+  "contentStarChartRiverNext": {
+    "message": "Next quote"
+  },
+  "contentStarChartRiverPrev": {
+    "message": "Previous quote"
+  },
+  "contentStarChartRiverTitle": {
+    "message": "Quote River"
+  },
+  "contentStarChartSearchPlaceholder": {
+    "message": "Search name or handle..."
+  },
+  "contentStarChartStatQuotes": {
+    "message": "Quotes"
+  },
+  "contentStarChartStatRetweets": {
+    "message": "Retweets"
+  },
+  "contentStarChartStatSpan": {
+    "message": "Quote span"
+  },
+  "contentStarChartStatSupporters": {
+    "message": "Supporters"
+  },
+  "contentStarChartStatsSectionTitle": {
+    "message": "Overview"
+  },
+  "contentStarChartTitle": {
+    "message": "Thank-You Star Chart"
+  },
+  "contentStarChartTitleLabel": {
+    "message": "VELOCITY MONITOR"
+  },
+  "contentUpdateDismiss": {
+    "message": "Got it"
+  },
+  "contentUpdateItemAiProviderBody": {
+    "message": "Open Settings → AI comment generation to choose X Grok, OpenAI-compatible providers, DeepSeek, OpenRouter, or local Ollama."
+  },
+  "contentUpdateItemAiProviderTitle": {
+    "message": "AI comment providers"
+  },
+  "contentUpdateItemBookmarkToolsBody": {
+    "message": "In Settings → Other features, enable the bookmark folder menu and bookmark counts to pick save folders, see saved locations, and show bookmark counts on the timeline."
+  },
+  "contentUpdateItemBookmarkToolsTitle": {
+    "message": "Bookmark tools are easier to find"
+  },
+  "contentUpdateItemFilterRulesBody": {
+    "message": "Content filtering now avoids more false positives around normal Telegram mentions, while catching additional WeChat / Telegram funnel patterns in replies and profile bios."
+  },
+  "contentUpdateItemFilterRulesTitle": {
+    "message": "Content filtering is steadier"
+  },
+  "contentUpdateItemHotOnlyBody": {
+    "message": "When Hot only is enabled, posts below the threshold are removed from the page. You can choose where it applies in the Popup or floating panel settings."
+  },
+  "contentUpdateItemHotOnlyTitle": {
+    "message": "Hot only state is clearer"
+  },
+  "contentUpdateItemReplyToolsBody": {
+    "message": "Added an option to send comments with Enter. Enable it in Settings → Other features → Press Enter to reply, then you no longer need Command + Enter in reply boxes."
+  },
+  "contentUpdateItemReplyToolsTitle": {
+    "message": "Press Enter to reply"
+  },
+  "contentUpdateSubtitle": {
+    "message": "A few useful changes in this update are easy to miss:"
+  },
+  "contentUpdateTitle": {
+    "message": "X Viral Monitor has been updated"
+  },
+  "contentVelocity": {
+    "message": "Velocity"
+  },
+  "contentViews": {
+    "message": "Views"
+  },
+  "contentViralScore": {
+    "message": "Viral Score"
+  },
+  "extDescription": {
+    "description": "Extension description",
+    "message": "Velocity badges, long-image reader, Markdown copy, supporter chart, and Grok reply drafts — all on X. No data collection."
+  },
+  "extName": {
+    "message": "KEARS X Monitor · Local"
+  },
+  "featureBadgeLabel": {
+    "message": "Velocity badges"
+  },
+  "featureBarkLabel": {
+    "message": "Bark notifications"
+  },
+  "featureBookmarkCountDesc": {
+    "message": "Display the bookmark count next to each tweet's bookmark button on the timeline."
+  },
+  "featureBookmarkCountTitle": {
+    "message": "🔖 Show bookmark count"
+  },
+  "featureBookmarkFoldersDesc": {
+    "message": "Hover over a tweet bookmark button to pick a folder, see where it is saved, or create a folder. Requires X Premium."
+  },
+  "featureBookmarkFoldersTitle": {
+    "message": "🔖 Bookmark folder menu"
+  },
+  "featureColorCardLabel": {
+    "message": "Custom color palette"
+  },
+  "featureCopyMdDesc": {
+    "message": "Adds a \"Copy as Markdown\" entry at the bottom of X's native share menu. Copies the tweet text, author, link and date in Markdown format."
+  },
+  "featureCopyMdLabel": {
+    "message": "Copy as Markdown"
+  },
+  "featureCopyMdTitle": {
+    "message": "📋 Copy tweet as Markdown"
+  },
+  "featureLeaderboardColsHint": {
+    "message": "Drag to reorder · check to show"
+  },
+  "featureLeaderboardDesc": {
+    "message": "Draggable floating panel showing the fastest-growing tweets visible on the current page. Click a row to scroll to the tweet."
+  },
+  "featureLeaderboardEdgeHideDesc": {
+    "message": "When enabled, drag the leaderboard to a screen edge and release to tuck it away."
+  },
+  "featureLeaderboardEdgeHideTitle": {
+    "message": "Edge-hide leaderboard"
+  },
+  "featureLeaderboardLabel": {
+    "message": "Leaderboard panel"
+  },
+  "featureLeaderboardResetDone": {
+    "message": "Reset — please refresh the page."
+  },
+  "featureLeaderboardResetPos": {
+    "message": "Reset leaderboard position"
+  },
+  "featureLeaderboardShowTop": {
+    "message": "Show top"
+  },
+  "featureLeaderboardTitle": {
+    "message": "📊 Velocity leaderboard"
+  },
+  "featureLeaderboardTweets": {
+    "message": "tweets"
+  },
+  "featureRateFilterLabel": {
+    "message": "Velocity filter"
+  },
+  "featureWebhookLabel": {
+    "message": "Private hot-tweet monitor"
+  },
+  "flashAiProviderSaved": {
+    "message": "AI provider settings saved"
+  },
+  "flashBadgeStyleSaved": {
+    "message": "Badge style saved ✓"
+  },
+  "flashBookmarkCountOff": {
+    "message": "Bookmark count disabled"
+  },
+  "flashBookmarkCountOn": {
+    "message": "Bookmark count enabled"
+  },
+  "flashBookmarkFoldersOff": {
+    "message": "Bookmark folder menu disabled"
+  },
+  "flashBookmarkFoldersOn": {
+    "message": "Bookmark folder menu enabled"
+  },
+  "flashColumnsSaved": {
+    "message": "Columns saved ✓"
+  },
+  "flashCopyMdOff": {
+    "message": "Copy-as-Markdown OFF"
+  },
+  "flashCopyMdOn": {
+    "message": "Copy-as-Markdown ON ✓"
+  },
+  "flashGrokEnterReplyOff": {
+    "message": "Enter to reply disabled"
+  },
+  "flashGrokEnterReplyOn": {
+    "message": "Enter to reply enabled"
+  },
+  "flashGrokPromptReset": {
+    "message": "Grok prompt reset ✓"
+  },
+  "flashGrokPromptSaved": {
+    "message": "Grok prompt saved ✓"
+  },
+  "flashGrokTempChatOff": {
+    "message": "Temporary chat disabled"
+  },
+  "flashGrokTempChatOn": {
+    "message": "Temporary chat enabled ✓"
+  },
+  "flashLeaderboardEdgeHideOff": {
+    "message": "Edge-hide OFF"
+  },
+  "flashLeaderboardEdgeHideOn": {
+    "message": "Edge-hide ON ✓"
+  },
+  "flashLeaderboardOff": {
+    "message": "Leaderboard OFF"
+  },
+  "flashLeaderboardOn": {
+    "message": "Leaderboard ON ✓"
+  },
+  "flashReset": {
+    "message": "Reset ✓"
+  },
+  "flashSaved": {
+    "message": "Saved ✓"
+  },
+  "flashShowingTop": {
+    "message": "Showing top $COUNT$ ✓",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "flashStarChartOff": {
+    "message": "Star chart disabled"
+  },
+  "flashStarChartOn": {
+    "message": "Star chart enabled"
+  },
+  "footerPoweredBy": {
+    "message": "Powered by"
+  },
+  "grokCustomTemplateName": {
+    "message": "Template $N$",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "grokDefaultTemplateName": {
+    "message": "Natural replies"
+  },
+  "grokShortTemplateLabel": {
+    "message": "Prompt template"
+  },
+  "grokTplNamePlaceholder": {
+    "message": "Template name"
+  },
+  "grokTplSaved": {
+    "message": "Saved"
+  },
+  "heroActivateExistingLink": {
+    "message": "Activate existing license"
+  },
+  "heroFreeTagline": {
+    "message": "Most features are free. A few advanced extras are Pro."
+  },
+  "heroProActive": {
+    "message": "Active · thanks for supporting!"
+  },
+  "heroTrialDayOne": {
+    "message": "1 day left in trial"
+  },
+  "heroTrialDaysLeft": {
+    "message": "$DAYS$ days left in trial",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "hoverHint": {
+    "message": "Hover badges to see views, likes, RT, replies, bookmarks and viral score."
+  },
+  "languageAuto": {
+    "message": "Auto / follow browser"
+  },
+  "languageEn": {
+    "message": "English"
+  },
+  "languageHint": {
+    "message": "Controls the popup, page overlays, and default Grok prompt language."
+  },
+  "languageJa": {
+    "message": "日本語"
+  },
+  "languageLabel": {
+    "message": "Language"
+  },
+  "languageZh": {
+    "message": "中文"
+  },
+  "popupColHandle": {
+    "message": "Username"
+  },
+  "popupColIcon": {
+    "message": "Tier icon"
+  },
+  "popupColPreview": {
+    "message": "Tweet preview"
+  },
+  "popupColRank": {
+    "message": "Rank"
+  },
+  "popupColVelocity": {
+    "message": "Velocity"
+  },
+  "popupColViews": {
+    "message": "Views"
+  },
+  "popupGrokEnterReplyHint": {
+    "message": "When enabled, plain Enter sends the reply. Shift/Command/Ctrl/Alt+Enter keep their original behavior."
+  },
+  "popupGrokEnterReplyLabel": {
+    "message": "Press Enter to reply"
+  },
+  "popupGrokPromptHint": {
+    "message": "Write only the instructions — [推文内容] and the \"one code block per reply\" rule are added automatically if missing. Put [推文内容] yourself to control where the source tweet goes. Click AI Generate in a reply box, choose a template, then pick one generated option."
+  },
+  "popupGrokPromptTitle": {
+    "message": "Grok comment prompt"
+  },
+  "popupGrokTempChatLabel": {
+    "message": "Use temporary chat (don't pollute Grok history)"
+  },
+  "popupStarChartHint": {
+    "message": "Adds a star-chart option to the share menu of any tweet."
+  },
+  "popupStarChartLabel": {
+    "message": "Thank-You Star Chart"
+  },
+  "popupSubtitle": {
+    "message": "Real-time impression velocity on X tweets"
+  },
+  "proActErrFormat": {
+    "message": "License key format is invalid."
+  },
+  "proActErrGeneric": {
+    "message": "Activation failed: $ERROR$",
+    "placeholders": {
+      "ERROR": {
+        "content": "$1"
+      }
+    }
+  },
+  "proActErrWorkerUnset": {
+    "message": "License proxy not configured yet — contact support."
+  },
+  "proActivateBtn": {
+    "message": "Activate"
+  },
+  "proActivateLabel": {
+    "message": "Already bought? Enter your license key:"
+  },
+  "proActivatePlaceholder": {
+    "message": "creem-XXXXX..."
+  },
+  "proActivatedField": {
+    "message": "Activated"
+  },
+  "proActivatedOk": {
+    "message": "License activated. Reload x.com to apply."
+  },
+  "proActivating": {
+    "message": "Activating…"
+  },
+  "proBannerFree": {
+    "message": "Free"
+  },
+  "proBannerPro": {
+    "message": "Pro active"
+  },
+  "proBannerTrial": {
+    "message": "Trial — $DAYS$ days left",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "proBannerTrialOne": {
+    "message": "Trial — 1 day left"
+  },
+  "proDeactivateBtn": {
+    "message": "Deactivate"
+  },
+  "proDeactivateErr": {
+    "message": "Deactivation failed."
+  },
+  "proDeactivatedOk": {
+    "message": "Deactivated."
+  },
+  "proDeactivating": {
+    "message": "Deactivating…"
+  },
+  "proExpiresField": {
+    "message": "Renews"
+  },
+  "proFreeBody": {
+    "message": "Velocity badges, leaderboard, bookmark counts, long-image reading, image enhancements, content filter, Grok helper, Markdown copy, and bookmark-folder tools remain free to use."
+  },
+  "proFreeTitle": {
+    "message": "What stays free"
+  },
+  "proLicenseField": {
+    "message": "License"
+  },
+  "proManageBtn": {
+    "message": "Manage subscription"
+  },
+  "proNudgeTrialEnd": {
+    "message": "Trial ends in $DAYS$ days — upgrade Pro to keep filtering.",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "proNudgeTrialEndOne": {
+    "message": "Trial ends in 1 day — upgrade Pro to keep filtering."
+  },
+  "proScopeBody": {
+    "message": "Pro covers a small set of advanced extras. Today it mainly powers velocity filtering; the exact paid scope may change by version, so the website has the latest details."
+  },
+  "proScopeTitle": {
+    "message": "What Pro means"
+  },
+  "proWebsiteLink": {
+    "message": "Read the website guide"
+  },
+  "rfAbsoluteViews": {
+    "message": "total views ≥"
+  },
+  "rfEnabled": {
+    "message": "Hide low-velocity tweets"
+  },
+  "rfLockedHint": {
+    "message": "Upgrade Pro to unlock the velocity filter."
+  },
+  "rfLongLegend": {
+    "message": "X Articles (long-form) — keep if either threshold passes"
+  },
+  "rfRatePerMin": {
+    "message": "views / min ≥"
+  },
+  "rfReset": {
+    "message": "Reset defaults"
+  },
+  "rfResetOk": {
+    "message": "Reset ✓"
+  },
+  "rfRuleHint": {
+    "message": "Rule: keep if (views/min > rate threshold) OR (total views > absolute threshold). Otherwise hide."
+  },
+  "rfSave": {
+    "message": "Save"
+  },
+  "rfSavedOk": {
+    "message": "Saved ✓"
+  },
+  "rfScopeHome": {
+    "message": "Home"
+  },
+  "rfScopeLegend": {
+    "message": "Scope"
+  },
+  "rfScopeList": {
+    "message": "Lists"
+  },
+  "rfScopeProfile": {
+    "message": "Profiles"
+  },
+  "rfScopeStatus": {
+    "message": "Tweet detail"
+  },
+  "rfShortLegend": {
+    "message": "Short tweets — keep if either threshold passes"
+  },
+  "rfSubLong": {
+    "message": "X Article (long)"
+  },
+  "rfSubShort": {
+    "message": "Short tweet"
+  },
+  "rfTitle": {
+    "message": "Velocity filter (Pro)"
+  },
+  "tabAbout": {
+    "message": "About"
+  },
+  "tabAi": {
+    "message": "AI replies"
+  },
+  "tabFilter": {
+    "message": "Filter"
+  },
+  "tabLeaderboard": {
+    "message": "Leaderboard"
+  },
+  "tabPro": {
+    "message": "Local"
+  },
+  "themeFollowSystem": {
+    "message": "Following system"
+  },
+  "themeLabel": {
+    "message": "Theme"
+  },
+  "themeSwitchToDark": {
+    "message": "Switch to dark"
+  },
+  "themeSwitchToLight": {
+    "message": "Switch to light"
+  },
+  "thresholdTrending": {
+    "message": "🚀 Trending threshold"
+  },
+  "thresholdViral": {
+    "message": "🔥 Viral threshold"
+  },
+  "tierNormal": {
+    "message": "Normal"
+  },
+  "tierTrending": {
+    "message": "Trending"
+  },
+  "tierViral": {
+    "message": "Viral"
+  },
+  "toastM2Hint": {
+    "message": "Stay tuned — coming in v1.8.0"
+  }
+}

@@ -1,0 +1,1082 @@
+{
+  "aboutShowUpdateNotes": {
+    "message": "查看更新弹窗"
+  },
+  "aboutShowUpdateNotesNoTab": {
+    "message": "请先打开一个 X 页面，再查看更新弹窗"
+  },
+  "aboutShowUpdateNotesSent": {
+    "message": "已在当前 X 页面打开更新弹窗"
+  },
+  "aboutUpdatesDesc": {
+    "message": "在当前 X 页面手动打开最新更新弹窗。"
+  },
+  "aboutUpdatesTitle": {
+    "message": "更新说明"
+  },
+  "accLeaderboard": {
+    "message": "流速榜与徽章"
+  },
+  "accOther": {
+    "message": "其它功能与设置"
+  },
+  "accPro": {
+    "message": "License / Pro"
+  },
+  "accRateFilter": {
+    "message": "流速过滤"
+  },
+  "accRateFilterSub": {
+    "message": "Pro"
+  },
+  "activateTitle": {
+    "message": "激活已有 License"
+  },
+  "advAppearanceTitle": {
+    "message": "外观"
+  },
+  "advBadgeThresholdsTitle": {
+    "message": "徽章阈值与样式"
+  },
+  "advGrokShortTitle": {
+    "message": "AI 回复 — 提示词模板"
+  },
+  "advLeaderboardTitle": {
+    "message": "流速榜详情"
+  },
+  "advOtherFeaturesTitle": {
+    "message": "其它功能"
+  },
+  "aiApiKeyLabel": {
+    "message": "API Key"
+  },
+  "aiBaseUrlLabel": {
+    "message": "Base URL"
+  },
+  "aiCheckLoginStatus": {
+    "message": "检查 Grok 就绪状态"
+  },
+  "aiGenerationSettingsTitle": {
+    "message": "生成设置"
+  },
+  "aiModelLabel": {
+    "message": "模型"
+  },
+  "aiPlatformLabel": {
+    "message": "平台"
+  },
+  "aiProviderHint": {
+    "message": "云端服务会把推文上下文发送到所选 AI 服务；Ollama 在本机运行。"
+  },
+  "aiProviderHintCloud": {
+    "message": "云端服务会把推文文本和回复上下文发送到所选 AI 服务。"
+  },
+  "aiProviderHintGrok": {
+    "message": "X Grok 使用当前 X 登录态，不需要 API Key。"
+  },
+  "aiProviderHintOllama": {
+    "message": "Ollama 在本机运行，请确认 Ollama 已启动且模型已下载。"
+  },
+  "aiProviderLabel": {
+    "message": "服务来源"
+  },
+  "aiProviderOllama": {
+    "message": "Ollama"
+  },
+  "aiProviderOllamaDesc": {
+    "message": "本机模型服务"
+  },
+  "aiProviderOpenAICompatible": {
+    "message": "OpenAI 兼容接口"
+  },
+  "aiProviderOpenAICompatibleDesc": {
+    "message": "OpenAI、DeepSeek、OpenRouter 等"
+  },
+  "aiProviderTitle": {
+    "message": "AI 评论服务"
+  },
+  "aiProviderXGrok": {
+    "message": "X Grok"
+  },
+  "aiProviderXGrokDesc": {
+    "message": "使用当前 X 登录态"
+  },
+  "aiReplyCountLabel": {
+    "message": "评论数量"
+  },
+  "aiServiceConfigTitle": {
+    "message": "服务配置"
+  },
+  "aiTestConnection": {
+    "message": "测试连接"
+  },
+  "aiTestFailed": {
+    "message": "连接测试失败"
+  },
+  "aiTestOk": {
+    "message": "连接测试通过"
+  },
+  "aiTestRunning": {
+    "message": "正在测试连接..."
+  },
+  "badgeStyleInlineClassic": {
+    "message": "经典行内"
+  },
+  "badgeStyleLabel": {
+    "message": "🏷️ 徽章样式"
+  },
+  "badgeStylePillSolid": {
+    "message": "胶囊实底"
+  },
+  "btnAdd": {
+    "message": "新增"
+  },
+  "btnBack": {
+    "message": "返回"
+  },
+  "btnCancel": {
+    "message": "取消"
+  },
+  "btnConfigure": {
+    "message": "配置 →"
+  },
+  "btnDelete": {
+    "message": "删除"
+  },
+  "btnReset": {
+    "message": "重置"
+  },
+  "btnResetTemplates": {
+    "message": "恢复默认模板"
+  },
+  "btnSave": {
+    "message": "保存"
+  },
+  "btnSaved": {
+    "message": "保存成功"
+  },
+  "cardFreeFeaturesTitle": {
+    "message": "免费功能"
+  },
+  "cardProFeaturesSub": {
+    "message": "进阶能力"
+  },
+  "cardProFeaturesTitle": {
+    "message": "Pro 功能"
+  },
+  "cfAddRule": {
+    "message": "添加规则"
+  },
+  "cfAllRulesTitle": {
+    "message": "全部规则"
+  },
+  "cfAutoSaved": {
+    "message": "已自动保存"
+  },
+  "cfBlacklistHandles": {
+    "message": "黑名单账号"
+  },
+  "cfBuiltinRule": {
+    "message": "内置"
+  },
+  "cfCustomEmpty": {
+    "message": "暂无自定义规则。"
+  },
+  "cfCustomRule": {
+    "message": "自定义"
+  },
+  "cfCustomTitle": {
+    "message": "自定义规则"
+  },
+  "cfDeleteRule": {
+    "message": "删除规则"
+  },
+  "cfEnabled": {
+    "message": "隐藏黄推 / 广告 / 引流回复"
+  },
+  "cfLevel": {
+    "message": "屏蔽强度"
+  },
+  "cfLevelLight": {
+    "message": "宽松"
+  },
+  "cfLevelStandard": {
+    "message": "标准"
+  },
+  "cfLevelStrict": {
+    "message": "严格"
+  },
+  "cfLockedHint": {
+    "message": "内容屏蔽是免费功能，可直接开启。"
+  },
+  "cfNoRules": {
+    "message": "暂无规则。"
+  },
+  "cfRuleCounts": {
+    "message": "当前强度启用 $COUNT$ 条内置规则，自定义 $CUSTOM$ 条。",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1"
+      },
+      "CUSTOM": {
+        "content": "$2"
+      }
+    }
+  },
+  "cfRuleHint": {
+    "message": "本地规则只在浏览器内运行，不上传内容；先应用白名单，再应用硬规则和强度阈值。"
+  },
+  "cfRulesDaysAgo": {
+    "message": "$N$ 天前",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfRulesHoursAgo": {
+    "message": "$N$ 小时前",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfRulesJustNow": {
+    "message": "刚刚"
+  },
+  "cfRulesMinutesAgo": {
+    "message": "$N$ 分钟前",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfRulesRefresh": {
+    "message": "立即检查更新"
+  },
+  "cfRulesRefreshErr": {
+    "message": "拉取失败,请稍后重试。"
+  },
+  "cfRulesRefreshOk": {
+    "message": "规则已更新。"
+  },
+  "cfRulesRefreshing": {
+    "message": "拉取中…"
+  },
+  "cfRulesSourceBundled": {
+    "message": "规则来源:内置"
+  },
+  "cfRulesSourceRemote": {
+    "message": "规则来源:远程 · 更新于 $AGO$",
+    "placeholders": {
+      "AGO": {
+        "content": "$1"
+      }
+    }
+  },
+  "cfScopeHint": {
+    "message": "仅作用于推文详情页评论区，不影响主页/搜索/用户主页/主推文本身。"
+  },
+  "cfTitle": {
+    "message": "内容屏蔽"
+  },
+  "cfValue": {
+    "message": "关键词 / 正则 / 域名"
+  },
+  "cfWhitelistDomains": {
+    "message": "白名单域名"
+  },
+  "cfWhitelistFollowing": {
+    "message": "始终放行已关注账号"
+  },
+  "cfWhitelistHandles": {
+    "message": "白名单账号"
+  },
+  "cfWhitelistTitle": {
+    "message": "白名单 / 黑名单设置"
+  },
+  "chipComingSoon": {
+    "message": "敬请期待"
+  },
+  "chipEnabled": {
+    "message": "已启用"
+  },
+  "chipTierFree": {
+    "message": "免费"
+  },
+  "chipTierPro": {
+    "message": "Pro"
+  },
+  "chipTierTrial": {
+    "message": "试用"
+  },
+  "chipTrialDays": {
+    "message": "还剩 $DAYS$ 天",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "chipTrialOne": {
+    "message": "还剩 1 天"
+  },
+  "comingListTitle": {
+    "message": "v1.8.0 即将推出"
+  },
+  "communityDevBadge": {
+    "message": "KEARS 本地自用版"
+  },
+  "communityDevSub": {
+    "message": "本地功能已开放，无需会员、激活或续费。基于 X Viral Monitor（MIT）社区模式构建。"
+  },
+  "contentBookmarkMenuCheckFailed": {
+    "message": "无法确认当前文件夹，点击文件夹可重试。"
+  },
+  "contentBookmarkMenuChecking": {
+    "message": "正在检查当前文件夹…"
+  },
+  "contentBookmarkMenuInFolder": {
+    "message": "已保存到："
+  },
+  "contentBookmarkMenuLoadFailed": {
+    "message": "加载文件夹失败，可能需要 X Premium。"
+  },
+  "contentBookmarkMenuLoadingFolders": {
+    "message": "正在加载书签文件夹…"
+  },
+  "contentBookmarkMenuNewFolderPlaceholder": {
+    "message": "+ 新建文件夹（回车）"
+  },
+  "contentBookmarkMenuNoFolders": {
+    "message": "还没有文件夹"
+  },
+  "contentBookmarkMenuNotInAny": {
+    "message": "尚未保存到任何文件夹"
+  },
+  "contentBookmarks": {
+    "message": "收藏"
+  },
+  "contentCopyMdAttribution": {
+    "message": "由 X Viral Monitor 提供"
+  },
+  "contentCopyMdCopyFailed": {
+    "message": "复制失败"
+  },
+  "contentCopyMdDone": {
+    "message": "已复制！"
+  },
+  "contentCopyMdLabel": {
+    "message": "复制为 Markdown"
+  },
+  "contentCopyMdNoTweetFound": {
+    "message": "未找到推文"
+  },
+  "contentCopyTweetCommentsDone": {
+    "message": "已复制推文与评论！"
+  },
+  "contentCopyTweetCommentsHeading": {
+    "message": "评论"
+  },
+  "contentCopyTweetCommentsLabel": {
+    "message": "复制推文与评论"
+  },
+  "contentFallbackTweetLabel": {
+    "message": "推文"
+  },
+  "contentLbHotActiveNotice": {
+    "message": "仅看热帖已开启，低于标准的帖子已隐藏"
+  },
+  "contentLbHotDetails": {
+    "message": "查看 Pro 范围"
+  },
+  "contentLbHotEnabledToast": {
+    "message": "仅看热帖已开启：未达到热帖标准的帖子会从页面移除并不显示。"
+  },
+  "contentLbHotOnly": {
+    "message": "仅看热帖"
+  },
+  "contentLbHotOpenSite": {
+    "message": "去官网开通"
+  },
+  "contentLbHotProSub": {
+    "message": "隐藏低浏览量推文,保留真正在传播的内容"
+  },
+  "contentLbHotProTitle": {
+    "message": "流速过滤是 Pro 功能"
+  },
+  "contentLbHotScopeCurrent": {
+    "message": "当前"
+  },
+  "contentLbHotScopeHome": {
+    "message": "首页 / 推荐流"
+  },
+  "contentLbHotScopeList": {
+    "message": "列表"
+  },
+  "contentLbHotScopeProfile": {
+    "message": "个人主页"
+  },
+  "contentLbHotScopeStatus": {
+    "message": "推文详情页"
+  },
+  "contentLbHotScopeTitle": {
+    "message": "生效范围"
+  },
+  "contentLeaderboardBackToPrevious": {
+    "message": "返回之前的滚动位置"
+  },
+  "contentLeaderboardClose": {
+    "message": "关闭热度榜"
+  },
+  "contentLeaderboardCloseSettings": {
+    "message": "关闭设置"
+  },
+  "contentLeaderboardColumns": {
+    "message": "显示列"
+  },
+  "contentLeaderboardDragToMove": {
+    "message": "拖动以移动"
+  },
+  "contentLeaderboardEdgeHide": {
+    "message": "贴边隐藏"
+  },
+  "contentLeaderboardEdgeShow": {
+    "message": "展开"
+  },
+  "contentLeaderboardSettings": {
+    "message": "打开热度榜设置"
+  },
+  "contentLeaderboardSettingsAutoSave": {
+    "message": "设置会自动保存，并立即应用到当前页面。"
+  },
+  "contentLeaderboardSettingsPanelTitle": {
+    "message": "热度榜设置"
+  },
+  "contentLeaderboardTitle": {
+    "message": "本页热点"
+  },
+  "contentLeaderboardTotalViews": {
+    "message": "总浏览量"
+  },
+  "contentLikes": {
+    "message": "点赞"
+  },
+  "contentPosted": {
+    "message": "发布时间"
+  },
+  "contentReplies": {
+    "message": "回复"
+  },
+  "contentRetweets": {
+    "message": "转发"
+  },
+  "contentStarChartAttribution": {
+    "message": "由 X Viral Monitor 提供"
+  },
+  "contentStarChartClose": {
+    "message": "关闭"
+  },
+  "contentStarChartDone": {
+    "message": "完成 — 共 {{COUNT}} 位支持者"
+  },
+  "contentStarChartDoneTruncated": {
+    "message": "已达上限 — 已加载 {{COUNT}} 位（仍有更多未加载）"
+  },
+  "contentStarChartEmpty": {
+    "message": "这条推文暂时没有转推或引用"
+  },
+  "contentStarChartError": {
+    "message": "加载失败：{{REASON}}"
+  },
+  "contentStarChartFilterAll": {
+    "message": "全部"
+  },
+  "contentStarChartFilterBoth": {
+    "message": "两者"
+  },
+  "contentStarChartFilterQuote": {
+    "message": "引用"
+  },
+  "contentStarChartFilterRetweet": {
+    "message": "转推"
+  },
+  "contentStarChartHeroEyebrow": {
+    "message": "谢谢每一个让这条推文继续走下去的人"
+  },
+  "contentStarChartHeroTitle": {
+    "message": "每一束光，都是一只把它传出去的手。"
+  },
+  "contentStarChartLegendBoth": {
+    "message": "两者皆有"
+  },
+  "contentStarChartLegendQuote": {
+    "message": "引用"
+  },
+  "contentStarChartLegendRT": {
+    "message": "转推"
+  },
+  "contentStarChartLoading": {
+    "message": "正在加载支持者..."
+  },
+  "contentStarChartMenuLabel": {
+    "message": "感谢星图"
+  },
+  "contentStarChartModuleNotLoaded": {
+    "message": "星图组件未加载 — 请刷新页面后重试"
+  },
+  "contentStarChartNoTweetFound": {
+    "message": "无法识别这条推文"
+  },
+  "contentStarChartPeopleSectionTitle": {
+    "message": "支持者"
+  },
+  "contentStarChartProgress": {
+    "message": "已加载 {{COUNT}} 位支持者"
+  },
+  "contentStarChartRateLimited": {
+    "message": "触发限频，等待 {{SECONDS}} 秒..."
+  },
+  "contentStarChartReset": {
+    "message": "重置视角"
+  },
+  "contentStarChartRiverEmpty": {
+    "message": "暂无引用推文"
+  },
+  "contentStarChartRiverNext": {
+    "message": "下一条引用"
+  },
+  "contentStarChartRiverPrev": {
+    "message": "上一条引用"
+  },
+  "contentStarChartRiverTitle": {
+    "message": "引用之河"
+  },
+  "contentStarChartSearchPlaceholder": {
+    "message": "搜索昵称或用户名..."
+  },
+  "contentStarChartStatQuotes": {
+    "message": "引用"
+  },
+  "contentStarChartStatRetweets": {
+    "message": "转推"
+  },
+  "contentStarChartStatSpan": {
+    "message": "引用时间跨度"
+  },
+  "contentStarChartStatSupporters": {
+    "message": "支持者"
+  },
+  "contentStarChartStatsSectionTitle": {
+    "message": "概览"
+  },
+  "contentStarChartTitle": {
+    "message": "感谢星图"
+  },
+  "contentStarChartTitleLabel": {
+    "message": "速度监测"
+  },
+  "contentUpdateDismiss": {
+    "message": "知道了"
+  },
+  "contentUpdateItemAiProviderBody": {
+    "message": "在设置 → AI 生成评论里选择服务来源：可以继续使用 X Grok，也可以接入 OpenAI 兼容接口、DeepSeek、OpenRouter 或本机 Ollama。"
+  },
+  "contentUpdateItemAiProviderTitle": {
+    "message": "AI 评论服务"
+  },
+  "contentUpdateItemBookmarkToolsBody": {
+    "message": "在设置 → 其他功能里可以开启书签文件夹菜单和显示书签数。开启后可选择保存文件夹、查看保存位置，并在时间线直接看到书签数量。"
+  },
+  "contentUpdateItemBookmarkToolsTitle": {
+    "message": "书签功能别错过"
+  },
+  "contentUpdateItemFilterRulesBody": {
+    "message": "内容屏蔽减少了普通 Telegram 讨论的误判，同时补充更多微信 / Telegram 引流广告特征，减少漏掉的广告回复和个人简介引流。"
+  },
+  "contentUpdateItemFilterRulesTitle": {
+    "message": "内容屏蔽更稳"
+  },
+  "contentUpdateItemHotOnlyBody": {
+    "message": "开启仅看热帖后，低于热帖标准的帖子会直接从页面移除；生效范围可以在 Popup 或悬浮面板设置里勾选。"
+  },
+  "contentUpdateItemHotOnlyTitle": {
+    "message": "仅看热帖状态更清楚"
+  },
+  "contentUpdateItemReplyToolsBody": {
+    "message": "新增评论时按 Enter 直接发送评论的功能。在设置 → 其他功能 → 按 Enter 直接回复开启后，回复框里不用再按 Command + Enter。"
+  },
+  "contentUpdateItemReplyToolsTitle": {
+    "message": "Enter 直接回复"
+  },
+  "contentUpdateSubtitle": {
+    "message": "这次更新里有几个容易错过的小功能："
+  },
+  "contentUpdateTitle": {
+    "message": "X Viral Monitor 已更新"
+  },
+  "contentVelocity": {
+    "message": "流速"
+  },
+  "contentViews": {
+    "message": "浏览量"
+  },
+  "contentViralScore": {
+    "message": "爆帖指数"
+  },
+  "extDescription": {
+    "message": "X 推文流速徽章、长图阅读、Markdown 复制、转发星图、Grok 回复辅助 — 全部本地处理，零数据收集。"
+  },
+  "extName": {
+    "message": "KEARS X Monitor · 本地版"
+  },
+  "featureBadgeLabel": {
+    "message": "流速徽章"
+  },
+  "featureBarkLabel": {
+    "message": "Bark 推送"
+  },
+  "featureBookmarkCountDesc": {
+    "message": "在时间线推文的书签按钮旁显示被收藏的数量。"
+  },
+  "featureBookmarkCountTitle": {
+    "message": "🔖 显示书签收藏数"
+  },
+  "featureBookmarkFoldersDesc": {
+    "message": "悬停推文书签按钮即可选择文件夹、查看已保存位置或新建文件夹。需要 X Premium。"
+  },
+  "featureBookmarkFoldersTitle": {
+    "message": "🔖 书签文件夹菜单"
+  },
+  "featureColorCardLabel": {
+    "message": "自定义色卡"
+  },
+  "featureCopyMdDesc": {
+    "message": "在 X 原生分享菜单底部添加“复制为 Markdown”入口，并将推文正文、作者、链接和时间复制为 Markdown 格式。"
+  },
+  "featureCopyMdLabel": {
+    "message": "Markdown 复制"
+  },
+  "featureCopyMdTitle": {
+    "message": "📋 复制推文为 Markdown"
+  },
+  "featureLeaderboardColsHint": {
+    "message": "拖动调整顺序 · 勾选控制显示"
+  },
+  "featureLeaderboardDesc": {
+    "message": "可拖拽的浮动面板，显示当前页面里增长最快的推文。点击某一行可滚动到对应推文。"
+  },
+  "featureLeaderboardEdgeHideDesc": {
+    "message": "开启后，将流速榜拖到屏幕边缘并松开即可收起。"
+  },
+  "featureLeaderboardEdgeHideTitle": {
+    "message": "贴边隐藏"
+  },
+  "featureLeaderboardLabel": {
+    "message": "流速榜面板"
+  },
+  "featureLeaderboardResetDone": {
+    "message": "已重置,请刷新页面。"
+  },
+  "featureLeaderboardResetPos": {
+    "message": "重置流速榜位置"
+  },
+  "featureLeaderboardShowTop": {
+    "message": "显示前"
+  },
+  "featureLeaderboardTitle": {
+    "message": "📊 流速榜"
+  },
+  "featureLeaderboardTweets": {
+    "message": "条推文"
+  },
+  "featureRateFilterLabel": {
+    "message": "流速过滤"
+  },
+  "featureWebhookLabel": {
+    "message": "私有热帖监控"
+  },
+  "flashAiProviderSaved": {
+    "message": "AI 评论服务设置已保存"
+  },
+  "flashBadgeStyleSaved": {
+    "message": "徽章样式已保存 ✓"
+  },
+  "flashBookmarkCountOff": {
+    "message": "已关闭书签数显示"
+  },
+  "flashBookmarkCountOn": {
+    "message": "已开启书签数显示"
+  },
+  "flashBookmarkFoldersOff": {
+    "message": "已关闭书签文件夹菜单"
+  },
+  "flashBookmarkFoldersOn": {
+    "message": "已开启书签文件夹菜单"
+  },
+  "flashColumnsSaved": {
+    "message": "列设置已保存 ✓"
+  },
+  "flashCopyMdOff": {
+    "message": "Markdown 复制已关闭"
+  },
+  "flashCopyMdOn": {
+    "message": "Markdown 复制已开启 ✓"
+  },
+  "flashGrokEnterReplyOff": {
+    "message": "已关闭 Enter 直接回复"
+  },
+  "flashGrokEnterReplyOn": {
+    "message": "已开启 Enter 直接回复"
+  },
+  "flashGrokPromptReset": {
+    "message": "Grok 提示词已重置 ✓"
+  },
+  "flashGrokPromptSaved": {
+    "message": "Grok 提示词已保存 ✓"
+  },
+  "flashGrokTempChatOff": {
+    "message": "已关闭临时对话"
+  },
+  "flashGrokTempChatOn": {
+    "message": "已开启临时对话 ✓"
+  },
+  "flashLeaderboardEdgeHideOff": {
+    "message": "贴边隐藏已关闭"
+  },
+  "flashLeaderboardEdgeHideOn": {
+    "message": "贴边隐藏已开启 ✓"
+  },
+  "flashLeaderboardOff": {
+    "message": "流速榜已关闭"
+  },
+  "flashLeaderboardOn": {
+    "message": "流速榜已开启 ✓"
+  },
+  "flashReset": {
+    "message": "已重置 ✓"
+  },
+  "flashSaved": {
+    "message": "已保存 ✓"
+  },
+  "flashShowingTop": {
+    "message": "当前显示前 $COUNT$ 条 ✓",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "flashStarChartOff": {
+    "message": "已关闭星图功能"
+  },
+  "flashStarChartOn": {
+    "message": "已开启星图功能"
+  },
+  "footerPoweredBy": {
+    "message": "Powered by"
+  },
+  "grokCustomTemplateName": {
+    "message": "模板 $N$",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "grokDefaultTemplateName": {
+    "message": "自然中文评论"
+  },
+  "grokShortTemplateLabel": {
+    "message": "提示词模板"
+  },
+  "grokTplNamePlaceholder": {
+    "message": "模板名称"
+  },
+  "grokTplSaved": {
+    "message": "已保存"
+  },
+  "heroActivateExistingLink": {
+    "message": "已购买？去激活"
+  },
+  "heroFreeTagline": {
+    "message": "基础功能免费开放，Pro 提供少量进阶能力"
+  },
+  "heroProActive": {
+    "message": "已激活 · 感谢你的支持!"
+  },
+  "heroTrialDayOne": {
+    "message": "试用还剩 1 天"
+  },
+  "heroTrialDaysLeft": {
+    "message": "试用还剩 $DAYS$ 天",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "hoverHint": {
+    "message": "悬停徽章查看浏览量、点赞、转发、回复、收藏与爆帖指数。"
+  },
+  "languageAuto": {
+    "message": "自动 / 跟随浏览器"
+  },
+  "languageEn": {
+    "message": "English"
+  },
+  "languageHint": {
+    "message": "控制弹窗、页面浮层和默认 Grok 提示词语言。"
+  },
+  "languageJa": {
+    "message": "日本語"
+  },
+  "languageLabel": {
+    "message": "语言"
+  },
+  "languageZh": {
+    "message": "中文"
+  },
+  "popupColHandle": {
+    "message": "用户名"
+  },
+  "popupColIcon": {
+    "message": "等级图标"
+  },
+  "popupColPreview": {
+    "message": "推文预览"
+  },
+  "popupColRank": {
+    "message": "排名"
+  },
+  "popupColVelocity": {
+    "message": "流速"
+  },
+  "popupColViews": {
+    "message": "浏览量"
+  },
+  "popupGrokEnterReplyHint": {
+    "message": "开启后，单独按 Enter 会发送回复；Shift/Command/Ctrl/Alt+Enter 保持原有行为。"
+  },
+  "popupGrokEnterReplyLabel": {
+    "message": "按 Enter 直接回复"
+  },
+  "popupGrokPromptHint": {
+    "message": "只写要求就行 —— 缺少 [推文内容] 和「每条评论用代码块包裹」时会自动补上。想指定原推文插入位置就自己写 [推文内容]。点击回复框里的 AI 生成后选择模板，生成完成后再从 Options 中选择一条填入。"
+  },
+  "popupGrokPromptTitle": {
+    "message": "Grok 评论提示词"
+  },
+  "popupGrokTempChatLabel": {
+    "message": "使用临时对话（不污染 Grok 历史记录）"
+  },
+  "popupStarChartHint": {
+    "message": "在每条推文的分享菜单中添加生成星图的入口。"
+  },
+  "popupStarChartLabel": {
+    "message": "感谢星图"
+  },
+  "popupSubtitle": {
+    "message": "X 推文的实时曝光流速"
+  },
+  "proActErrFormat": {
+    "message": "License Key 格式不正确。"
+  },
+  "proActErrGeneric": {
+    "message": "激活失败: $ERROR$",
+    "placeholders": {
+      "ERROR": {
+        "content": "$1"
+      }
+    }
+  },
+  "proActErrWorkerUnset": {
+    "message": "License 服务暂不可用，请稍后再试或联系支持。"
+  },
+  "proActivateBtn": {
+    "message": "激活"
+  },
+  "proActivateLabel": {
+    "message": "已购买？在这里激活"
+  },
+  "proActivatePlaceholder": {
+    "message": "creem-XXXXX..."
+  },
+  "proActivatedField": {
+    "message": "激活时间"
+  },
+  "proActivatedOk": {
+    "message": "激活成功,刷新 x.com 后生效。"
+  },
+  "proActivating": {
+    "message": "正在激活…"
+  },
+  "proBannerFree": {
+    "message": "免费版"
+  },
+  "proBannerPro": {
+    "message": "Pro 已激活"
+  },
+  "proBannerTrial": {
+    "message": "试用中 — 还剩 $DAYS$ 天",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "proBannerTrialOne": {
+    "message": "试用中 — 还剩 1 天"
+  },
+  "proDeactivateBtn": {
+    "message": "取消激活"
+  },
+  "proDeactivateErr": {
+    "message": "取消激活失败。"
+  },
+  "proDeactivatedOk": {
+    "message": "已取消激活。"
+  },
+  "proDeactivating": {
+    "message": "正在取消…"
+  },
+  "proExpiresField": {
+    "message": "续费时间"
+  },
+  "proFreeBody": {
+    "message": "流速徽章、流速榜、书签数、长图阅读、图片增强、内容屏蔽、Grok 辅助、Markdown 复制、书签文件夹等常用功能，不需要开通 Pro。"
+  },
+  "proFreeTitle": {
+    "message": "哪些功能免费？"
+  },
+  "proLicenseField": {
+    "message": "License"
+  },
+  "proManageBtn": {
+    "message": "管理订阅"
+  },
+  "proNudgeTrialEnd": {
+    "message": "试用还剩 $DAYS$ 天，开通 Pro 后可继续使用流速过滤。",
+    "placeholders": {
+      "DAYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "proNudgeTrialEndOne": {
+    "message": "试用还剩 1 天，开通 Pro 后可继续使用流速过滤。"
+  },
+  "proScopeBody": {
+    "message": "Pro 面向更进阶的使用场景。目前主要是流速过滤；以后如果调整付费范围，会在官网同步说明。"
+  },
+  "proScopeTitle": {
+    "message": "哪些属于 Pro？"
+  },
+  "proWebsiteLink": {
+    "message": "查看官网说明"
+  },
+  "rfAbsoluteViews": {
+    "message": "总浏览量 ≥"
+  },
+  "rfEnabled": {
+    "message": "隐藏低流速推文"
+  },
+  "rfLockedHint": {
+    "message": "流速过滤是 Pro 功能，可前往官网了解开通方式。"
+  },
+  "rfLongLegend": {
+    "message": "X Articles 长文 — 任一过线即显示"
+  },
+  "rfRatePerMin": {
+    "message": "views / 分钟 ≥"
+  },
+  "rfReset": {
+    "message": "恢复默认"
+  },
+  "rfResetOk": {
+    "message": "已重置 ✓"
+  },
+  "rfRuleHint": {
+    "message": "规则: 若 (views/min > 速率阈值) 或 (总浏览量 > 绝对阈值) 任一成立即显示, 否则隐藏。"
+  },
+  "rfSave": {
+    "message": "保存"
+  },
+  "rfSavedOk": {
+    "message": "已保存 ✓"
+  },
+  "rfScopeHome": {
+    "message": "首页"
+  },
+  "rfScopeLegend": {
+    "message": "作用域"
+  },
+  "rfScopeList": {
+    "message": "列表"
+  },
+  "rfScopeProfile": {
+    "message": "博主主页"
+  },
+  "rfScopeStatus": {
+    "message": "帖子详情"
+  },
+  "rfShortLegend": {
+    "message": "短推 — 任一过线即显示"
+  },
+  "rfSubLong": {
+    "message": "长文 (X Article)"
+  },
+  "rfSubShort": {
+    "message": "短推"
+  },
+  "rfTitle": {
+    "message": "流速过滤 (Pro)"
+  },
+  "tabAbout": {
+    "message": "关于"
+  },
+  "tabAi": {
+    "message": "AI 评论"
+  },
+  "tabFilter": {
+    "message": "过滤"
+  },
+  "tabLeaderboard": {
+    "message": "流速榜"
+  },
+  "tabPro": {
+    "message": "本地版"
+  },
+  "themeFollowSystem": {
+    "message": "跟随系统"
+  },
+  "themeLabel": {
+    "message": "主题"
+  },
+  "themeSwitchToDark": {
+    "message": "切换到深色"
+  },
+  "themeSwitchToLight": {
+    "message": "切换到明亮"
+  },
+  "thresholdTrending": {
+    "message": "🚀 蹿升阈值"
+  },
+  "thresholdViral": {
+    "message": "🔥 爆款阈值"
+  },
+  "tierNormal": {
+    "message": "正常"
+  },
+  "tierTrending": {
+    "message": "蹿升"
+  },
+  "tierViral": {
+    "message": "爆款"
+  },
+  "toastM2Hint": {
+    "message": "v1.8.0 即将推出"
+  }
+}
