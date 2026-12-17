@@ -202,15 +202,48 @@ function placeDock(){
   const anchored=!!r&&r.width>=32&&r.height>=32&&r.bottom<=innerHeight+2&&r.top>=-2&&r.right>0&&r.left<innerWidth;
   const wide=anchored&&r.width>=154;
   const edge=anchored&&!wide?one('[data-testid="primaryColumn"],main[role="main"],main')?.getBoundingClientRect().left:null;
-  const tight=anchored&&!wide&&edge>r.right&&edge-r.right<39;
-  const size=wide?Math.min(40,Math.max(28,Math.round(r.height-10))):tight?28:34;
-  const clamp=(x,hi)=>Math.max(6,Math.min(x,hi-6));
-  const x=anchored?clamp(wide?r.right-size-6:tight?Math.min(edge-2,r.right+9)-size:r.right+5,innerWidth-size):56;
-  const y=anchored?clamp(tight?r.bottom-size+7:r.top+(r.height-size)/2,innerHeight-size):Math.max(6,innerHeight-123);
+  const clamp=(v,hi)=>Math.max(6,Math.min(v,hi-6));
+  let size,x,y,gx,gy;
+  if(wide){
+    size=Math.min(40,Math.max(28,Math.round(r.height-10)));
+    x=clamp(r.right-size-6,innerWidth-size);
+    y=clamp(r.top+(r.height-size)/2,innerHeight-size);
+    gx=r.left+6;
+    gy=y;
+  }else if(anchored){
+    // Narrow icon-only rail: pair ≡ (left) and K (right) horizontally beneath the circular Post button.
+    const hasEdge=!!edge&&edge>r.left+44;
+    const maxRight=hasEdge?Math.min(innerWidth-6,edge-6):innerWidth-6;
+    const symW=hasEdge?Math.max(0,edge-r.right)*2+r.width-12:maxRight-6;
+    const railW=Math.max(52,Math.min(maxRight-6,symW));
+    const gap=railW<64?4:6;
+    size=Math.min(30,Math.max(24,Math.floor((railW-gap)/2)));
+    const pairW=size*2+gap;
+    const cx=r.left+r.width/2;
+    const pairLeft=Math.max(6,Math.min(cx-pairW/2,maxRight-pairW));
+    gx=pairLeft;
+    x=pairLeft+size+gap;
+    const acctEl=one('[data-testid="SideNav_AccountSwitcher_Button"]');
+    const acct=acctEl&&acctEl.getBoundingClientRect();
+    const hasAcct=!!acct&&acct.height>0&&acct.top>r.bottom;
+    const belowRoom=(hasAcct?acct.top:innerHeight-6)-r.bottom;
+    if(belowRoom>=size+12){
+      y=hasAcct&&belowRoom<=size+40?r.bottom+(belowRoom-size)/2:r.bottom+10;
+    }else if(r.top-size-10>=6){
+      y=r.top-size-10;
+    }else{
+      y=clamp(r.bottom+6,innerHeight-size);
+    }
+    gy=y;
+  }else{
+    size=34;
+    x=56;
+    y=Math.max(6,innerHeight-123);
+    gx=14;
+    gy=y;
+  }
   node.classList.toggle('pinned',anchored);
   node.classList.toggle('beside',anchored&&!wide);
-  const gx=wide?r.left+6:anchored?clamp(r.left+(r.width-size)/2,innerWidth-size):14;
-  const gy=wide?y:anchored?clamp(r.bottom+size+12<innerHeight?r.bottom+9:r.top-size-8,innerHeight-size):y;
   const layout=[x,y,gx,gy,size].map(Math.round).join('/');
   if(node.dataset.layout!==layout){node.dataset.layout=layout;node.style.cssText='left:'+Math.round(x)+'px;top:'+Math.round(y)+'px;bottom:auto;--plus:'+size+'px;--gx:'+Math.round(gx)+'px;--gy:'+Math.round(gy)+'px'}
   node.hidden=!!one('[role="dialog"][aria-modal="true"],[data-testid="sheetDialog"],[role="dialog"] [data-testid^="tweetTextarea_"]');
