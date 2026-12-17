@@ -1,9 +1,29 @@
 # KEARS Pick
 
+<p align="center">
+  <img src="docs/previews/cover.png" width="880" alt="KEARS Pick — 我的 X 我做主">
+</p>
+
 一个开源、100% 本地运行的 **X (Twitter) 桌面端效率与视觉增强 Chrome 扩展**（Manifest V3）。  
 无需 API Key、无需自建后端、不上传任何数据——专注把刷推、找爆款、管博主、存素材做成顺手的日常工具。
 
-> 当前版本：**`0.7.8`** · MIT License
+> 当前版本：**`0.7.8`** · MIT License · 以下预览图均使用插件真实界面与模拟数据展示
+
+---
+
+## 功能速览
+
+| 补回浏览量与收藏数 | 推文平均流速对比 | 博主画像与悬停依据 |
+| :---: | :---: | :---: |
+| ![浏览量与收藏数](docs/previews/pick-01-metrics.png) | ![推文平均流速](docs/previews/pick-02-velocity.png) | ![博主画像悬停依据](docs/previews/pick-profile.png) |
+
+| 特关双环头像圈 & 液态玻璃分组 | 网格阅读器排序 | 收藏 / 复制 MD / 存素材 |
+| :---: | :---: | :---: |
+| ![特关头像圈与博主分组](docs/previews/pick-04-groups.png) | ![网格阅读器排序](docs/previews/pick-03-grid.png) | ![收藏复制与存素材](docs/previews/pick-05-archive.png) |
+
+| 六套主题配色 & 自由取色 | 30 秒安装选对文件夹 |
+| :---: | :---: |
+| ![主题配色设置](docs/previews/pick-06-themes.png) | ![安装时选择 extension 文件夹](docs/previews/pick-07-install.png) |
 
 ---
 
