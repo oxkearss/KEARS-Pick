@@ -1203,12 +1203,6 @@ function formatVelocity(v) {
   return Math.round(v).toString();
 }
 
-const pickIcons=['🌱','🚀','🔥','⚡','☄️'];
-function pickTier(velocity) {
-  const {trending,viral}=velocityThresholds;
-  return velocity>=viral*10?4:velocity>=viral*5?3:velocity>=viral?2:velocity>=trending?1:0;
-}
-
 // === Scoring ===
 function computeScore(data) {
   const now = Date.now();
@@ -1353,17 +1347,15 @@ function renderBadges() {
     article.setAttribute('data-xvm-scored-id', tweetId);
 
     const { velocity, score } = computeScore(data);
+    // 🌱 normal | 🚀 trending | 🔥 viral
+    const prefix = velocity >= velocityThresholds.viral ? '\u{1F525}' : velocity >= velocityThresholds.trending ? '\u{1F680}' : '\u{1F331}';
     const colorClass = velocity >= velocityThresholds.viral ? 'xvm-badge--red' : velocity >= velocityThresholds.trending ? 'xvm-badge--orange' : 'xvm-badge--green';
     const velocityLabel = formatVelocity(velocity);
-    if (!velocityLabel) continue;
+    if (!prefix || !velocityLabel) continue;
 
     const badge = document.createElement('span');
     badge.className = `xvm-badge ${colorClass}`;
-    const {trending,viral}=velocityThresholds;
-    const tier=pickTier(velocity);
-    badge.dataset.prefix = pickIcons[tier];
-    badge.dataset.tier = tier;
-    badge.dataset.caption = ['冒芽','起飞','热浪','超载','炸场'][tier];
+    badge.dataset.prefix = prefix;
     badge.dataset.velocity = velocityLabel;
 
     // Tooltip: show/hide a single shared fixed element
@@ -1374,9 +1366,10 @@ function renderBadges() {
       String(postedDate.getHours()).padStart(2, '0') + ':' +
       String(postedDate.getMinutes()).padStart(2, '0') + ':' +
       String(postedDate.getSeconds()).padStart(2, '0');
+    const {trending,viral}=velocityThresholds;
     const tooltipContent =
-      `${badge.dataset.prefix} ${badge.dataset.caption} · 平均每小时 ${Math.round(velocity).toLocaleString()} 次\n` +
-      `🌱 <${(trending).toLocaleString()}  🚀 ≥${(trending).toLocaleString()}  🔥 ≥${(viral).toLocaleString()}\n⚡ ≥${(viral*5).toLocaleString()}  ☄️ ≥${(viral*10).toLocaleString()} 次/小时\n` +
+      `${badge.dataset.prefix} · 平均每小时 ${Math.round(velocity).toLocaleString()} 次\n` +
+      `🌱 <${(trending).toLocaleString()}  🚀 ≥${(trending).toLocaleString()}  🔥 ≥${(viral).toLocaleString()}\n` +
       '浏览量 ÷ 发布小时数（不足 6 分钟按 6 分钟）\n' +
       `${i18n('contentViews')}: ${data.views.toLocaleString()}\n` +
       `${i18n('contentLikes')}: ${data.likes.toLocaleString()}\n` +
@@ -3091,7 +3084,10 @@ function lbEscapeHtml(s) {
 const LB_COLUMN_RENDERERS = {
   rank: (_t, i) => `<span class="xvm-lb-rank">${i + 1}</span>`,
   icon: (t) => {
-    const icon = pickIcons[pickTier(t.velocity)];
+    const tier = t.velocity >= velocityThresholds.viral ? 'red'
+      : t.velocity >= velocityThresholds.trending ? 'orange'
+        : 'green';
+    const icon = tier === 'red' ? '\u{1F525}' : tier === 'orange' ? '\u{1F680}' : '\u{1F331}';
     return `<span class="xvm-lb-icon">${icon}</span>`;
   },
   handle: (t) => {

@@ -33,7 +33,7 @@ const launch=require('./chrome.cjs');
  });
  assert(await x.evaluate(()=>{
    const tip=document.querySelector('.xvm-tooltip');
-   return tip.innerText.includes('起飞') && tip.innerText.includes('☄️') &&
+   return tip.innerText.includes('不足 6 分钟') && tip.innerText.includes('🔥 ≥') && !tip.innerText.includes('☄️') &&
      tip.getBoundingClientRect().bottom<=innerHeight;
  }));
  console.log('native badge + fallback dedup PASS');

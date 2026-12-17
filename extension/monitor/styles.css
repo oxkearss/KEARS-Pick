@@ -28,7 +28,7 @@
   display: none !important;
 }
 
-.xvm-badge::before { content: attr(data-prefix) " " attr(data-caption); }
+.xvm-badge::before { content: attr(data-prefix); }
 .xvm-badge::after { content: attr(data-velocity) "/h"; }
 
 /* Rate filter hide is driven by ONE root attribute toggle so flipping
@@ -86,10 +86,6 @@ html[data-xvm-badge-style="inline-classic"] .xvm-badge--red { color: #f44336; ba
 }
 
 .xvm-tooltip {
-  box-sizing: border-box;
-  max-width: calc(100vw - 16px);
-  max-height: calc(100vh - 16px);
-  overflow: auto;
   display: none;
   position: fixed;
   z-index: 2147483647;
@@ -2654,12 +2650,3 @@ img.xvm-liv-img {
 .xvm-bk-error-msg {
   color: #c23c1c;
 }
-
-
-/* Petal-to-comet velocity scale. Keep inline-classic compact. */
-.xvm-badge[data-tier="1"]{background:#0057ff;color:white}
-.xvm-badge[data-tier="2"]{background:linear-gradient(115deg,#bf3000,#c71342);color:white}
-.xvm-badge[data-tier="3"]{background:linear-gradient(110deg,#30228e,#7324cd);color:white}
-.xvm-badge[data-tier="4"]{background:linear-gradient(115deg,#003dc2,#6020c9 53%,#bd005b);color:white;box-shadow:0 0 0 2px #8168ff38,0 2px 10px #0057ff4d}
-html[data-xvm-badge-style="inline-classic"] .xvm-badge[data-tier]{box-shadow:none}
-@media(max-width:520px){.xvm-badge[data-tier]::before{content:attr(data-prefix)}}

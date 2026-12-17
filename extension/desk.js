@@ -20,7 +20,7 @@ const icon=k=>'<svg width="17" height="17" viewBox="0 0 24 24" fill="none" strok
 const avatar=u=>'<span class="avatar">'+e(u[0].toUpperCase())+'</span>';
 const empty=(h,p)=>'<div class="empty"><strong>'+e(h)+'</strong>'+e(p)+'</div>';
 const names={reader:'网格阅读',groups:'本地分组',people:'关注与粉丝',stars:'特别关注',settings:'设置'};
-root.innerHTML='<style>' + KD_CSS + PickSkins.css + PickSkins.pickerCSS + '.flow:has(.kp-chip){background:none!important;padding:0}' + '</style><div id="dock"></div><div id="dialog"></div><div role="status" id="toast"></div>';
+root.innerHTML='<style>'+KD_CSS+'</style><div id="dock"></div><div id="dialog"></div><div role="status" id="toast"></div>';
 let compact=true, dockMarkup='', sourcePost=null, staleNotified=false;
 let state=Desk.fresh(),me='',ready=false,route='',view='',target='',draft='',focusBefore,timeout,expiry,frame,loading=0,offset=60;
 let counts=new Map(),saving=new Set(),posts=new Map(),people=new Map(),marks=new Set(),shown=new Set(),translations=new Map(),bookmarkAdjust=new Map(),netMetrics=new Map();
@@ -442,10 +442,6 @@ function groups(){
   (state.groups.length?state.groups.map(g=>'<section class="box stack"><div class="row wrap"><h2 class="grow">'+e(g.name)+' <small>'+g.members.length+' 人</small></h2>'+sel('mode-'+g.id,modes,g.mode,'分组显示方式')+btn('rename','改名','bare',g.id)+btn('remove','删除','bare warn',g.id)+'</div><div class="tabs">'+g.members.map(u=>'<span class="chip">'+userLink(u)+btn('out','×','',g.id+':'+u,'移出分组')+'</span>').join('')+'</div><form data-form="add" data-id="'+g.id+'"><input class="grow" name="users" required placeholder="@账号，可粘贴多个，用空格分隔"><button>加入</button></form><div class="row wrap">'+btn('liveGroup','在 X 刷本组','solid',g.id)+btn('byGroup','本页网格','blue',g.id)+btn('bulk','导入本页作者','bare',g.id)+'</div></section>').join(''):empty('还没有分组','先建一个组，再点帖子旁的「＋ 分组」。'))+
   '<div class="muted">导入仅处理当前页面已浏览到的作者或成员，不自动滚动，也不会同步 X 名单。</div></div>';
 }
-function flowChip(x){
-  const c=config(),id=PickSkins.normalize(c.skin);
-  return id==='original'?Pulse.badge(x):PickSkins.render(id,x.tier,Pulse.fmt(x.velocity),c.inline);
-}
 function config(){return state.pulse||Pulse.defaults}
 function enrich(x){return Pulse.rate(Desk.metrics(x,counts.get(x.user)??state.people.find(p=>p.user===x.user)?.fans,state.threshold),config())}
 let ranking='velocity',lastRanking='';
@@ -460,7 +456,7 @@ function refreshRank(){
   const sample=rows.length+' / '+posts.size+' 条 · '+({velocity:'平均浏览 / 小时',score:'互动数据完整',views:'浏览次数',bookmarks:'收藏次数'})[ranking];
   if($('#sample').textContent!==sample)$('#sample').textContent=sample;
   const html=rows.map((x,i)=>{
-    const value=ranking==='velocity'?flowChip(x):ranking==='score'?x.score+' 分':Pulse.fmt(x[ranking]);
+    const value=ranking==='velocity'?Pulse.badge(x):ranking==='score'?x.score+' 分':Pulse.fmt(x[ranking]);
     return '<div class="rankRow '+(x.id===target?'current':'')+'"><span class="pos">'+String(i+1).padStart(2,'0')+'</span><div class="grow"><div class="row"><strong class="grow truncate">'+(state.shade&&x.user===me?'已遮挡':'@'+e(x.user))+'</strong><b class="flow lvl'+x.stage+'">'+value+'</b></div>'+
     btn('locate',e(x.text||'查看媒体帖'),'locate',x.id,'定位到时间线，或打开原帖')+
     '<div class="row meta"><small class="grow">'+(x.views==null?'':Pulse.fmt(x.views)+' 浏览')+(x.score!=null?' · '+x.score+' 分':'')+'</small>'+btn('file','存素材','bare blue',x.id)+link(uri(x),'原帖 ↗')+'</div></div></div>'
@@ -470,7 +466,7 @@ function refreshRank(){
 function monitorSettings(){
   const c=config();
   return '<section class="box stack"><div class="row"><h3 class="grow">流速与热度</h3>'+btn('page','本页流速榜','bare blue','rank')+'</div><form data-form="pulse" class="stack"><div class="row wrap"><label class="row"><input name="show" type="checkbox" '+(c.show?'checked':'')+'>显示流速</label><label class="row"><input name="inline" type="checkbox" '+(c.inline?'checked':'')+'>极简样式</label><label class="row"><input name="only" type="checkbox" '+(c.only?'checked':'')+'>首页仅看热门</label></div>'+
-  PickSkins.picker(c)+'<div class="row wrap">'+[['trending','🚀 火箭 / 小时'],['viral','🔥 火焰 / 小时']].map(([k,n])=>'<label class="grow">'+n+'<br><input style="width:100%" name="'+k+'" type="number" min="1" max="1000000000" step="1" required value="'+c[k]+'"></label>').join('')+'<label>榜单条数<br><select name="limit">'+opts([5,10,20,50].map(v=>[v,v]),c.limit)+'</select></label></div><small>总浏览量 ÷ 发布小时数。前 6 分钟按 6 分钟计。🌱 冒芽低于 🚀 起飞门槛。🔥 热浪门槛的 5 倍为 ⚡ 超载，10 倍为 ☄️ 炸场。仅看热门时，缺少流速的帖子仍显示。</small><div class="row"><button class="solid">保存流速设置</button><span class="grow"></span>'+btn('classic','经典 X Monitor 设置 ↗','bare blue')+'</div></form></section>';
+  '<div class="row wrap">'+[['trending','🚀 火箭 / 小时'],['viral','🔥 火焰 / 小时']].map(([k,n])=>'<label class="grow">'+n+'<br><input style="width:100%" name="'+k+'" type="number" min="1" max="1000000000" step="1" required value="'+c[k]+'"></label>').join('')+'<label>榜单条数<br><select name="limit">'+opts([5,10,20,50].map(v=>[v,v]),c.limit)+'</select></label></div><small>总浏览量 ÷ 发布小时数。前 6 分钟按 6 分钟计。低于火箭门槛为 🌱。仅看热门时，缺少流速的帖子仍显示。</small><div class="row"><button class="solid">保存门槛</button><span class="grow"></span>'+btn('classic','经典 X Monitor 设置 ↗','bare blue')+'</div></form></section>';
 }
 function reader(){
   if(!state.groups.some(g=>g.id===filter.group))filter.group='';
@@ -479,7 +475,7 @@ function reader(){
 function card(x){
   const long=x.text.length>180;
   return '<article class="card" data-id="'+x.id+'"><div class="row">'+avatar(x.user)+'<div class="grow"><strong class="truncate">'+e(state.shade&&x.user===me?'已遮挡':x.name)+'</strong><small>'+(state.shade&&x.user===me?'':userLink(x.user))+(x.date?' · '+new Date(x.date).toLocaleDateString('zh-CN',{month:'short',day:'numeric'}):'')+'</small></div>'+btn('pick','＋ 分组','pill',x.user)+'</div>'+
-    (x.velocity!=null&&config().show?'<div class="row"><b class="flow lvl'+x.stage+'">'+flowChip(x)+'</b><small>'+(x.score==null?'':x.score+' 分')+'</small></div>':'')+
+    (x.velocity!=null&&config().show?'<div class="row"><b class="flow lvl'+x.stage+'">'+Pulse.badge(x)+'</b><small>'+(x.score==null?'':x.score+' 分')+'</small></div>':'')+
     (x.hit?'<span class="outlier">低粉高曝光 · '+x.fans.toLocaleString()+' 粉丝 / '+x.views.toLocaleString()+' 浏览 · '+ +x.ratio.toFixed(1)+'×</span>':'')+
     '<p class="'+(long?'fold':'')+'">'+e(x.text||'媒体帖子')+'</p>'+(long?btn('expand','展开全文','bare blue'):'')+
     (x.photo?'<img loading="lazy" referrerpolicy="no-referrer" class="media" src="'+e(x.photo)+'" alt="帖子配图">':'')+(x.quote?'<blockquote>'+e(x.quote)+'</blockquote>':'')+
@@ -555,7 +551,7 @@ root.addEventListener('submit',ev=>{
     return safely(edit({kind:'bulk',id:f.dataset.id,users:list}).then(()=>{dock();const input=$('.flyout [name=users]');if(input)input.value=''}));
   }
   if(f.dataset.form==='pulse'){
-    const config={skin:PickSkins.normalize(v.get('skin')),trending:Number(v.get('trending')),viral:Number(v.get('viral')),show:v.has('show'),inline:v.has('inline'),only:v.has('only'),limit:Number(v.get('limit'))};
+    const config={trending:Number(v.get('trending')),viral:Number(v.get('viral')),show:v.has('show'),inline:v.has('inline'),only:v.has('only'),limit:Number(v.get('limit'))};
     return safely(edit({kind:'pulse',config}).then(()=>toast('已保存流速设置')));
   }
   if(f.dataset.form==='limit')return safely(edit({kind:'threshold',...Object.fromEntries(v)}));
@@ -573,9 +569,6 @@ root.addEventListener('input',ev=>{
 });
 root.addEventListener('change',ev=>{
   const el=ev.target;
-  if(el.name==='skin'&&el.form?.dataset.form==='pulse'){
-    el.form.querySelector('.kp-samples').innerHTML=PickSkins.samples(el.value);
-  }
   if(el.dataset.member)safely(edit({kind:'member',id:el.dataset.member,user:target,on:el.checked}));
 });
 async function translate(id,b){

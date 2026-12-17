@@ -597,8 +597,6 @@ function fmtNum(n) { return n >= 1000 ? (n / 1000).toFixed(0) + 'k' : n.toString
 function updateRangeLabels(v) {
   document.getElementById('range-green').textContent = `< ${fmtNum(v.trending)}/h`;
   document.getElementById('range-orange').textContent = `${fmtNum(v.trending)} ~ ${fmtNum(v.viral)}/h`;
-  document.getElementById('range-bolt').textContent = `≥ ${fmtNum(v.viral*5)}/h`;
-  document.getElementById('range-comet').textContent = `≥ ${fmtNum(v.viral*10)}/h`;
   document.getElementById('range-red').textContent = `≥ ${fmtNum(v.viral)}/h`;
 }
 

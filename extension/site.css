@@ -131,8 +131,3 @@ kears-view-count > a:focus-visible .kears-view-ico::before{
   color:var(--pick-ink)!important;
   font:620 11.5px/1.35 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif!important;
 }
-
-/* Keep the classic monitor's interaction and metrics, replacing only its artwork. */
-.xvm-badge[data-pick-skin]{padding:0!important;background:none!important;box-shadow:none!important;gap:0!important}
-.xvm-badge[data-pick-skin]::before,.xvm-badge[data-pick-skin]::after{display:none!important}
-.xvm-badge[data-pick-skin] kears-skin{display:inline-flex;pointer-events:none}
