@@ -57,6 +57,7 @@ const Signals=(()=>{
     }
     b.classList.toggle('dark',Number(data.color.match(/\d+/)?.[0])>150);
     b.setAttribute('aria-label',Pulse.describe(x)+'，点击打开流速榜');
+    if(active===host)show(host);
   }
   return {draw,hide};
 })();
