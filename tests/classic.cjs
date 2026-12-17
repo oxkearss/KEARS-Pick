@@ -26,6 +26,16 @@ const launch=require('./chrome.cjs');
  });
  await x.waitForSelector('.xvm-badge');await x.waitForFunction(()=>!document.querySelector('kears-velocity'));
  assert.equal(await x.evaluate(()=>document.querySelector('.xvm-badge').dataset.prefix),'🚀');
+ await x.evaluate(()=>{
+   const b=document.querySelector('.xvm-badge');
+   b.style.cssText='position:fixed;bottom:4px;right:8px';
+   b.dispatchEvent(new MouseEvent('mouseenter'));
+ });
+ assert(await x.evaluate(()=>{
+   const tip=document.querySelector('.xvm-tooltip');
+   return tip.innerText.includes('起飞') && tip.innerText.includes('☄️') &&
+     tip.getBoundingClientRect().bottom<=innerHeight;
+ }));
  console.log('native badge + fallback dedup PASS');
  await p.bringToFront();await p.evaluate(()=>chrome.storage.local.set({badgeStyle:'inline-classic'}));console.log('style set');await x.bringToFront();await x.waitForSelector('html[data-xvm-badge-style="inline-classic"]');
  await p.bringToFront();await p.click('#mode');await p.waitForSelector('#mode:enabled');assert.equal((await status()).scripts,0);

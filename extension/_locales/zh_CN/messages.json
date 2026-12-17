@@ -1068,13 +1068,13 @@
     "message": "🔥 爆款阈值"
   },
   "tierNormal": {
-    "message": "正常"
+    "message": "冒芽"
   },
   "tierTrending": {
-    "message": "蹿升"
+    "message": "起飞"
   },
   "tierViral": {
-    "message": "爆款"
+    "message": "热浪"
   },
   "toastM2Hint": {
     "message": "v1.8.0 即将推出"

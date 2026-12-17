@@ -152,7 +152,7 @@ function darkShell(){
     document.querySelector('main').prepend(art);
     await fetch('/i/api/graphql/demo/HomeTimeline');
   });
-  await p.waitForFunction(()=>document.querySelector('#noViewsTweet kears-velocity')?.shadowRoot?.querySelector('button')?.textContent==='🚀 9.2k/h');
+  await p.waitForFunction(()=>document.querySelector('#noViewsTweet kears-velocity')?.shadowRoot?.querySelector('button')?.textContent==='🚀 起飞 9.2k/h');
   await p.waitForFunction(()=>document.querySelector('#noViewsTweet kears-bm-count')?.textContent==='27');
   await p.waitForFunction(()=>document.querySelector('#noViewsTweet kears-view-count .kears-view-num')?.textContent==='1.8万');
   const viewCheck=await p.evaluate(()=>{

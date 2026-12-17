@@ -42,7 +42,7 @@ if(require.main===module)(async()=>{
  const wait=n=>p.waitForFunction(n=>document.querySelectorAll('kears-velocity').length===n,{},n);
  const click=s=>p.evaluate(s=>document.querySelector('kears-desk').shadowRoot.querySelector(s).click(),s);
  await wait(3);
- assert.deepEqual(await p.evaluate(()=>Array.from(document.querySelectorAll('kears-velocity'),e=>e.shadowRoot.querySelector('button').textContent)),['🌱 620/h','🚀 5.2k/h','🔥 24.0k/h']);
+ assert.deepEqual(await p.evaluate(()=>Array.from(document.querySelectorAll('kears-velocity'),e=>e.shadowRoot.querySelector('button').textContent)),['🌱 冒芽 620/h','🚀 起飞 5.2k/h','🔥 热浪 24.0k/h']);
  const b=await p.evaluateHandle(()=>document.querySelectorAll('kears-velocity')[1].shadowRoot.querySelector('button'));
  await b.hover();await p.waitForSelector('kears-ticker',{visible:true});await b.click();await p.mouse.move(5,5);
  await p.waitForFunction(()=>document.querySelector('kears-desk').shadowRoot.querySelectorAll('.rankRow').length===3);
@@ -55,7 +55,7 @@ if(require.main===module)(async()=>{
  await p.evaluate(()=>document.querySelector('.xvm-badge').remove());await wait(3);
  await p.evaluate(()=>document.querySelector('time').removeAttribute('datetime'));await wait(2);
  await p.evaluate(()=>{document.querySelector('time').dateTime=new Date(Date.now()-7200000).toISOString();document.querySelector('[role=group]').ariaLabel='1 回复，3 转帖，8 点赞，2 书签，1.2 万 次浏览'});await wait(3);
- assert.equal(await p.evaluate(()=>document.querySelector('kears-velocity').shadowRoot.querySelector('button').textContent),'🚀 6.0k/h');
+ assert.equal(await p.evaluate(()=>document.querySelector('kears-velocity').shadowRoot.querySelector('button').textContent),'🚀 起飞 6.0k/h');
  await p.setViewport({width:390,height:700});assert(await p.evaluate(()=>Array.from(document.querySelectorAll('.heads')).every(row=>row.scrollWidth<=row.clientWidth+1)));
  await p.setViewport({width:1100,height:750});await p.emulateMediaFeatures([{name:'prefers-color-scheme',value:'dark'}]);
  await p.evaluate(()=>{document.body.style.backgroundColor='rgb(0, 0, 0)';document.querySelector('main').style.cssText='background:black;color:white';document.querySelector('header b').textContent='首页 · 夜间'});

@@ -15,10 +15,13 @@ const Pulse=(()=>{
     const part=(v,max,points)=>Math.min(v/max,1)*points;
     const score=complete?Math.round(part(velocity,50000,40)+part(x.views?(l+r+p)/x.views:0,.1,25)+part(l?r/l:0,.5,20)+part(l?b/l:0,.3,15)):null;
     const stage=velocity>=config.viral?2:velocity>=config.trending?1:0;
-    return {...x,velocity,score,stage};
+    // Keep the three filter stages independent from the five visual tiers.
+    const tier=velocity>=config.viral*10?4:velocity>=config.viral*5?3:stage;
+    return {...x,velocity,score,stage,tier,trending:config.trending,viral:config.viral};
   }
   const fmt=n=>n==null?'—':n>=1e6?(n/1e6).toFixed(1)+'M':n>=1000?(n/1000).toFixed(1)+'k':String(Math.round(n));
-  const badge=x=>x.stage===null?'':(['🌱','🚀','🔥'][x.stage]+' '+fmt(x.velocity)+'/h');
+  const labels=['🌱 冒芽','🚀 起飞','🔥 热浪','⚡ 超载','☄️ 炸场'];
+  const badge=x=>x.stage===null?'':labels[x.tier??x.stage]+' '+fmt(x.velocity)+'/h';
   const stat=n=>n==null?'—':n.toLocaleString('zh-CN');
   function count(el,empty=false){
     if(!el)return null;
@@ -53,7 +56,14 @@ const Pulse=(()=>{
   }
   function describe(x){
     const pairs=[['浏览',x.views],['点赞',x.likes],['转发',x.retweets],['回复',x.replies],['书签',x.bookmarks]];
-    return [badge(x)+'  ·  发布后平均流速',pairs.slice(0,2).map(([k,n])=>k+' '+stat(n)).join('     '),pairs.slice(2).map(([k,n])=>k+' '+stat(n)).join('   '),
+    const t=x.trending??defaults.trending,v=x.viral??defaults.viral;
+    const hours=Math.max(0,(Date.now()-x.date)/3600000);
+    return [badge(x)+'  ·  发布后平均流速',
+    '每小时约 '+stat(Math.round(x.velocity))+' 次  ·  已发布 '+(hours<1?Math.floor(hours*60)+' 分钟':hours.toFixed(1)+' 小时'),
+    '🌱 <'+stat(t)+'   🚀 ≥'+stat(t)+'   🔥 ≥'+stat(v),
+    '⚡ ≥'+stat(v*5)+'   ☄️ ≥'+stat(v*10)+'  次/小时',
+    '浏览量 ÷ 发布小时数（不足 6 分钟按 6 分钟）',
+    pairs.slice(0,2).map(([k,n])=>k+' '+stat(n)).join('     '),pairs.slice(2).map(([k,n])=>k+' '+stat(n)).join('   '),
     x.score==null?'互动数据不全，暂不评分':'爆帖评分 '+x.score+' / 100',new Date(x.date).toLocaleString('zh-CN')].join('\n');
   }
   return {defaults,options,rate,fmt,badge,stats,describe};
