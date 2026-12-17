@@ -65,7 +65,7 @@ const Desk=(()=>{
         break;
       case 'palette':s.palette=Flow.colors(o.colors);break;
       case 'option':
-        if(['pause','shade','keys','badges','composer'].includes(o.key))s[o.key]=!!o.value;
+        if(['pause','shade','keys','badges','composer','profiles'].includes(o.key))s[o.key]=!!o.value;
         else if(o.key==='quiet')s.quiet=o.value?Date.now()+3600000:0;
         else if(o.key==='theme'&&['light','dark','auto'].includes(o.value))s.theme=o.value;
         else if(o.key==='layout')s.layout=o.value==='arc'?'arc':'grid';

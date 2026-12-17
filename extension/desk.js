@@ -20,7 +20,7 @@ const icon=k=>'<svg width="17" height="17" viewBox="0 0 24 24" fill="none" strok
 const avatar=u=>'<span class="avatar">'+e(u[0].toUpperCase())+'</span>';
 const empty=(h,p)=>'<div class="empty"><strong>'+e(h)+'</strong>'+e(p)+'</div>';
 const names={reader:'网格阅读',groups:'本地分组',people:'关注与粉丝',stars:'特别关注',settings:'设置'};
-root.innerHTML='<style>'+KD_CSS+'</style><div id="dock"></div><div id="dialog"></div><div role="status" id="toast"></div>';
+root.innerHTML='<style>' + KD_CSS + PickSkins.css + PickSkins.pickerCSS + '.flow:has(.kp-chip){background:none!important;padding:0}' + '</style><div id="dock"></div><div id="dialog"></div><div role="status" id="toast"></div>';
 let compact=true, dockMarkup='', sourcePost=null, staleNotified=false;
 let state=Desk.fresh(),me='',ready=false,route='',view='',target='',draft='',focusBefore,timeout,expiry,frame,loading=0,offset=60;
 let counts=new Map(),saving=new Set(),posts=new Map(),people=new Map(),marks=new Set(),shown=new Set(),translations=new Map(),bookmarkAdjust=new Map(),netMetrics=new Map();
@@ -31,6 +31,7 @@ window.addEventListener('message',ev=>{
     if(!item||!/^\d{1,24}$/.test(String(item.id||'')))continue;
     const prev=netMetrics.get(item.id);
     const next={
+      author:ProfileRules.author(item.author),
       views:Number.isFinite(item.views)?item.views:(prev?.views??null),
       likes:Number.isFinite(item.likes)?item.likes:(prev?.likes??null),
       retweets:Number.isFinite(item.retweets)?item.retweets:(prev?.retweets??null),
@@ -38,7 +39,7 @@ window.addEventListener('message',ev=>{
       bookmarks:Number.isFinite(item.bookmarks)?item.bookmarks:(prev?.bookmarks??null),
       date:Number.isFinite(item.date)&&item.date>0?item.date:(prev?.date??0)
     };
-    if(!prev||prev.views!==next.views||prev.bookmarks!==next.bookmarks||prev.likes!==next.likes){changed=true}
+    if(next.author||prev?.author||!prev||prev.views!==next.views||prev.bookmarks!==next.bookmarks||prev.likes!==next.likes){changed=true}
     netMetrics.set(item.id,next);
     if(netMetrics.size>2000)netMetrics.delete(netMetrics.keys().next().value);
   }
@@ -441,6 +442,10 @@ function groups(){
   (state.groups.length?state.groups.map(g=>'<section class="box stack"><div class="row wrap"><h2 class="grow">'+e(g.name)+' <small>'+g.members.length+' 人</small></h2>'+sel('mode-'+g.id,modes,g.mode,'分组显示方式')+btn('rename','改名','bare',g.id)+btn('remove','删除','bare warn',g.id)+'</div><div class="tabs">'+g.members.map(u=>'<span class="chip">'+userLink(u)+btn('out','×','',g.id+':'+u,'移出分组')+'</span>').join('')+'</div><form data-form="add" data-id="'+g.id+'"><input class="grow" name="users" required placeholder="@账号，可粘贴多个，用空格分隔"><button>加入</button></form><div class="row wrap">'+btn('liveGroup','在 X 刷本组','solid',g.id)+btn('byGroup','本页网格','blue',g.id)+btn('bulk','导入本页作者','bare',g.id)+'</div></section>').join(''):empty('还没有分组','先建一个组，再点帖子旁的「＋ 分组」。'))+
   '<div class="muted">导入仅处理当前页面已浏览到的作者或成员，不自动滚动，也不会同步 X 名单。</div></div>';
 }
+function flowChip(x){
+  const c=config(),id=PickSkins.normalize(c.skin);
+  return id==='original'?Pulse.badge(x):PickSkins.render(id,x.tier,Pulse.fmt(x.velocity),c.inline);
+}
 function config(){return state.pulse||Pulse.defaults}
 function enrich(x){return Pulse.rate(Desk.metrics(x,counts.get(x.user)??state.people.find(p=>p.user===x.user)?.fans,state.threshold),config())}
 let ranking='velocity',lastRanking='';
@@ -455,7 +460,7 @@ function refreshRank(){
   const sample=rows.length+' / '+posts.size+' 条 · '+({velocity:'平均浏览 / 小时',score:'互动数据完整',views:'浏览次数',bookmarks:'收藏次数'})[ranking];
   if($('#sample').textContent!==sample)$('#sample').textContent=sample;
   const html=rows.map((x,i)=>{
-    const value=ranking==='velocity'?Pulse.badge(x):ranking==='score'?x.score+' 分':Pulse.fmt(x[ranking]);
+    const value=ranking==='velocity'?flowChip(x):ranking==='score'?x.score+' 分':Pulse.fmt(x[ranking]);
     return '<div class="rankRow '+(x.id===target?'current':'')+'"><span class="pos">'+String(i+1).padStart(2,'0')+'</span><div class="grow"><div class="row"><strong class="grow truncate">'+(state.shade&&x.user===me?'已遮挡':'@'+e(x.user))+'</strong><b class="flow lvl'+x.stage+'">'+value+'</b></div>'+
     btn('locate',e(x.text||'查看媒体帖'),'locate',x.id,'定位到时间线，或打开原帖')+
     '<div class="row meta"><small class="grow">'+(x.views==null?'':Pulse.fmt(x.views)+' 浏览')+(x.score!=null?' · '+x.score+' 分':'')+'</small>'+btn('file','存素材','bare blue',x.id)+link(uri(x),'原帖 ↗')+'</div></div></div>'
@@ -465,7 +470,7 @@ function refreshRank(){
 function monitorSettings(){
   const c=config();
   return '<section class="box stack"><div class="row"><h3 class="grow">流速与热度</h3>'+btn('page','本页流速榜','bare blue','rank')+'</div><form data-form="pulse" class="stack"><div class="row wrap"><label class="row"><input name="show" type="checkbox" '+(c.show?'checked':'')+'>显示流速</label><label class="row"><input name="inline" type="checkbox" '+(c.inline?'checked':'')+'>极简样式</label><label class="row"><input name="only" type="checkbox" '+(c.only?'checked':'')+'>首页仅看热门</label></div>'+
-  '<div class="row wrap">'+[['trending','🚀 火箭 / 小时'],['viral','🔥 火焰 / 小时']].map(([k,n])=>'<label class="grow">'+n+'<br><input style="width:100%" name="'+k+'" type="number" min="1" max="1000000000" step="1" required value="'+c[k]+'"></label>').join('')+'<label>榜单条数<br><select name="limit">'+opts([5,10,20,50].map(v=>[v,v]),c.limit)+'</select></label></div><small>总浏览量 ÷ 发布小时数。前 6 分钟按 6 分钟计。🌱 冒芽低于 🚀 起飞门槛。🔥 热浪门槛的 5 倍为 ⚡ 超载，10 倍为 ☄️ 炸场。仅看热门时，缺少流速的帖子仍显示。</small><div class="row"><button class="solid">保存门槛</button><span class="grow"></span>'+btn('classic','经典 X Monitor 设置 ↗','bare blue')+'</div></form></section>';
+  PickSkins.picker(c)+'<div class="row wrap">'+[['trending','🚀 火箭 / 小时'],['viral','🔥 火焰 / 小时']].map(([k,n])=>'<label class="grow">'+n+'<br><input style="width:100%" name="'+k+'" type="number" min="1" max="1000000000" step="1" required value="'+c[k]+'"></label>').join('')+'<label>榜单条数<br><select name="limit">'+opts([5,10,20,50].map(v=>[v,v]),c.limit)+'</select></label></div><small>总浏览量 ÷ 发布小时数。前 6 分钟按 6 分钟计。🌱 冒芽低于 🚀 起飞门槛。🔥 热浪门槛的 5 倍为 ⚡ 超载，10 倍为 ☄️ 炸场。仅看热门时，缺少流速的帖子仍显示。</small><div class="row"><button class="solid">保存流速设置</button><span class="grow"></span>'+btn('classic','经典 X Monitor 设置 ↗','bare blue')+'</div></form></section>';
 }
 function reader(){
   if(!state.groups.some(g=>g.id===filter.group))filter.group='';
@@ -474,7 +479,7 @@ function reader(){
 function card(x){
   const long=x.text.length>180;
   return '<article class="card" data-id="'+x.id+'"><div class="row">'+avatar(x.user)+'<div class="grow"><strong class="truncate">'+e(state.shade&&x.user===me?'已遮挡':x.name)+'</strong><small>'+(state.shade&&x.user===me?'':userLink(x.user))+(x.date?' · '+new Date(x.date).toLocaleDateString('zh-CN',{month:'short',day:'numeric'}):'')+'</small></div>'+btn('pick','＋ 分组','pill',x.user)+'</div>'+
-    (x.velocity!=null&&config().show?'<div class="row"><b class="flow lvl'+x.stage+'">'+Pulse.badge(x)+'</b><small>'+(x.score==null?'':x.score+' 分')+'</small></div>':'')+
+    (x.velocity!=null&&config().show?'<div class="row"><b class="flow lvl'+x.stage+'">'+flowChip(x)+'</b><small>'+(x.score==null?'':x.score+' 分')+'</small></div>':'')+
     (x.hit?'<span class="outlier">低粉高曝光 · '+x.fans.toLocaleString()+' 粉丝 / '+x.views.toLocaleString()+' 浏览 · '+ +x.ratio.toFixed(1)+'×</span>':'')+
     '<p class="'+(long?'fold':'')+'">'+e(x.text||'媒体帖子')+'</p>'+(long?btn('expand','展开全文','bare blue'):'')+
     (x.photo?'<img loading="lazy" referrerpolicy="no-referrer" class="media" src="'+e(x.photo)+'" alt="帖子配图">':'')+(x.quote?'<blockquote>'+e(x.quote)+'</blockquote>':'')+
@@ -525,12 +530,14 @@ function colorSettings(){
     '</div></form>';
 }
 function toggle(k,label,desc){
-  return '<div class="row item"><div class="grow"><strong>'+label+'</strong><p class="sub">'+desc+'</p></div><button role="switch" aria-label="'+label+'" aria-checked="'+!!(k==='quiet'?state.quiet>Date.now():state[k])+'" class="toggle" data-act="option" data-val="'+k+'"></button></div>';
+  return '<div class="row item"><div class="grow"><strong>'+label+'</strong><p class="sub">'+desc+'</p></div><button role="switch" aria-label="'+label+'" aria-checked="'+!!(k==='profiles'?state.profiles!==false:k==='quiet'?state.quiet>Date.now():state[k])+'" class="toggle" data-act="option" data-val="'+k+'"></button></div>';
 }
 function settings(){
   const quiet=state.quiet>Date.now();
   return '<div class="narrow stack"><h1>设置</h1><p class="sub">'+(state.shade?'录屏遮挡中':'当前账号 @'+me)+' · 数据保存在本机浏览器</p><div class="row item"><strong class="grow">显示主题</strong>'+sel('theme',[['auto','跟随系统'],['light','浅色'],['dark','深色']],state.theme,'显示主题')+'</div>'+
   colorSettings()+toggle('badges','关注高亮','标出关注了你的人，在自己的关注列表中提示可能未回关的人')+
+  '<section class="box stack">'+toggle('profiles','博主画像','悬停、聚焦或点按标签查看依据。仅统计看到的样本，按当前账号在本机记录，关闭后停止采集。')+
+  '<div class="row wrap"><small class="grow">近 30 天，最多 200 位博主，每人 20 条。仅供参考。</small>'+btn('clearProfiles','清空画像记录','bare')+'</div></section>'+
   monitorSettings()+tuning()+[['quiet','勿扰一小时',quiet?'隐藏通知数字至 '+new Date(state.quiet).toLocaleTimeString():'隐藏 X 通知角标和标题计数'],['shade','录屏遮挡','模糊页面上识别到的本人资料，录屏前仍需检查画面'],['composer','输入优化','在发帖框旁显示排版预览，可复制结果'],['keys','详情页快捷键','1 回复 · 2 打开引用菜单 · 3 点赞 · 4 原生书签。后两项先确认。']].map(args=>toggle(...args)).join('')+
   '<div class="muted">按 Alt / Option + Shift + X 打开阅读器，Esc 关闭。中英翻译在本机运行。首次可能需要 Chrome 下载语言包，也可在原帖使用 X 翻译。</div></div>';
 }
@@ -548,7 +555,7 @@ root.addEventListener('submit',ev=>{
     return safely(edit({kind:'bulk',id:f.dataset.id,users:list}).then(()=>{dock();const input=$('.flyout [name=users]');if(input)input.value=''}));
   }
   if(f.dataset.form==='pulse'){
-    const config={trending:Number(v.get('trending')),viral:Number(v.get('viral')),show:v.has('show'),inline:v.has('inline'),only:v.has('only'),limit:Number(v.get('limit'))};
+    const config={skin:PickSkins.normalize(v.get('skin')),trending:Number(v.get('trending')),viral:Number(v.get('viral')),show:v.has('show'),inline:v.has('inline'),only:v.has('only'),limit:Number(v.get('limit'))};
     return safely(edit({kind:'pulse',config}).then(()=>toast('已保存流速设置')));
   }
   if(f.dataset.form==='limit')return safely(edit({kind:'threshold',...Object.fromEntries(v)}));
@@ -566,6 +573,9 @@ root.addEventListener('input',ev=>{
 });
 root.addEventListener('change',ev=>{
   const el=ev.target;
+  if(el.name==='skin'&&el.form?.dataset.form==='pulse'){
+    el.form.querySelector('.kp-samples').innerHTML=PickSkins.samples(el.value);
+  }
   if(el.dataset.member)safely(edit({kind:'member',id:el.dataset.member,user:target,on:el.checked}));
 });
 async function translate(id,b){
@@ -640,7 +650,12 @@ async function click(b){
   if(a==='star')await toggleStar(v);
   if(a==='up'||a==='down')await edit({kind:'move',user:v,by:a==='up'?-1:1});
   if(a==='pause')await edit({kind:'option',key:'pause',value:!state.pause});
-  if(a==='option')await edit({kind:'option',key:v,value:v==='quiet'?state.quiet<=Date.now():!state[v]});
+  if(a==='clearProfiles'&&confirm('清空当前账号的博主画像样本？清空后将先关闭画像，可随时重新开启。')){
+    const owner=me;
+    await edit({kind:'option',key:'profiles',value:false});
+    await Profiles.clear(owner);toast('已清空画像记录');
+  }
+  if(a==='option')await edit({kind:'option',key:v,value:v==='profiles'?state.profiles===false:v==='quiet'?state.quiet<=Date.now():!state[v]});
   if(a==='out'||a==='quickOut'){
     const [id,user]=v.split(':');
     await edit({kind:'member',id,user,on:false});
@@ -1009,6 +1024,7 @@ function reveal(a,key,hide){
   action(el,'show','已过滤 · 显示这条',()=>{shown.add(key);schedule()});
 }
 function reset(){
+  Profiles.reset();
   Stream.reset();
   compact=true;faces.clear();bookmarkAdjust.clear();
   sourcePost=null;posts.clear();people.clear();shown.clear();translations.clear();filter={term:''};relations={term:''};
@@ -1025,6 +1041,8 @@ async function scan(){
   }
   const who=Site.owner(),path=location.pathname+(location.pathname==='/search'?location.search:'');
   if(who!==me){
+    Profiles.begin('',false,schedule);
+    if(me)netMetrics.clear();
     reset();counts.clear();marks.clear();shelf.clear();shelfTicket++;markReady=false;groupId='';me=who;state=Desk.fresh();ready=false;$('#dock').hidden=true;$('#dock').style.display='none';
     const ticket=++loading;
     if(!me)return;
@@ -1041,11 +1059,12 @@ async function scan(){
   }
   if(path!==route){route=path;reset()}
   if($('#dock').style.display)$('#dock').style.display='';
+  Profiles.begin(me,state.profiles!==false,schedule);
   const visible=Desk.rule(state),home=/^\/home\/?$/.test(path);
   for(const a of all(Site.postSelector)){
     try{
       const raw=Site.post(a);
-      if(!raw){all('kears-tools,kears-article-tools,kears-bm-count,kears-view-count',a).filter(n=>n.closest(Site.postSelector)===a).forEach(n=>n.remove());reveal(a,'',false);Signals.draw(a,null,config());continue}
+      if(!raw){Profiles.remove(a);all('kears-tools,kears-article-tools,kears-bm-count,kears-view-count',a).filter(n=>n.closest(Site.postSelector)===a).forEach(n=>n.remove());reveal(a,'',false);Signals.draw(a,null,config());continue}
       const live=Pulse.stats(a,raw);
       const net=netMetrics.get(live.id);
       if(net){
@@ -1065,6 +1084,7 @@ async function scan(){
       posts.set(x.id,x);
       if(posts.size>400){const id=posts.keys().next().value;posts.delete(id);translations.delete(id)}
       reveal(a,x.id,home&&(!visible(x.user)||(config().only&&rated.stage===0))&&!shown.has(x.id));
+      Profiles.draw(a,x,net,me,state);
       if(!a.parentElement?.closest(Site.postSelector)&&one('[data-testid="User-Name"]',a))tweetTools(a,x);
       else all('kears-tools,kears-article-tools',a).filter(n=>n.closest(Site.postSelector)===a).forEach(n=>n.remove());
     }catch{}

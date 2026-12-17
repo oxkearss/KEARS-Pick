@@ -1,6 +1,26 @@
 // One isolated control per rendered article. Never put labels in X's own tweet text or metrics.
 const Signals=(()=>{
   const slots=new WeakMap();
+  const chips=new CSSStyleSheet();
+  chips.replaceSync(PickSkins.css);
+  function styleClassic(el,id,article){
+    const tier=Number(el.dataset.tier);
+    const flat=document.documentElement.dataset.xvmBadgeStyle==='inline-classic';
+    const html=id==='original'?'':PickSkins.render(id,tier,el.dataset.velocity,flat);
+    let mount=el.querySelector('kears-skin');
+    if(!html){
+      mount?.remove();
+      if(el.hasAttribute('data-pick-skin'))el.removeAttribute('data-pick-skin');
+      return;
+    }
+    if(!mount?.shadowRoot){
+      mount=document.createElement('kears-skin');
+      mount.attachShadow({mode:'open'}).adoptedStyleSheets=[chips];el.append(mount);
+    }
+    if(!el.hasAttribute('data-pick-skin'))el.setAttribute('data-pick-skin','');
+    mount.toggleAttribute('data-dark',parseInt(getComputedStyle(article).color.match(/\d+/)?.[0],10)>150);
+    if(slots.get(mount)!==html){mount.shadowRoot.innerHTML=html;slots.set(mount,html)}
+  }
   const root=document.createElement('kears-ticker');
   root.style.cssText='position:fixed;display:none;pointer-events:none;z-index:2147483647;left:0;top:0';
   const layer=root.attachShadow({mode:'closed'});
@@ -11,7 +31,7 @@ const Signals=(()=>{
   function show(b){
     const data=slots.get(b);if(!data)return;
     if(!root.isConnected)document.documentElement.append(root);
-    active=b;tip.textContent=Pulse.describe(data.item);root.style.display='block';
+    active=b;tip.textContent=data.description;root.style.display='block';
     const rect=b.getBoundingClientRect();
     root.style.left=Math.max(8,Math.min(innerWidth-root.offsetWidth-8,rect.right-root.offsetWidth))+'px';
     root.style.top=(innerHeight-rect.bottom>=root.offsetHeight+14?rect.bottom+6:Math.max(6,rect.top-root.offsetHeight-6))+'px';
@@ -23,6 +43,8 @@ const Signals=(()=>{
     const owned=sel=>Array.from(article.querySelectorAll(sel)).find(el=>el.closest('article[data-testid="tweet"]')===article);
     let host=owned('kears-velocity');
     const xvm=owned('.xvm-badge');
+    const skin=PickSkins.normalize(cfg.skin);
+    if(xvm)styleClassic(xvm,skin,article);
     const xvmVisible=!!xvm&&getComputedStyle(xvm).display!=='none';
     if(!x||!cfg.show||x.velocity===null||xvmVisible){remove(host);return}
     const user=owned('[data-testid="User-Name"]'),more=owned('[data-testid="caret"]');
@@ -44,7 +66,8 @@ button[data-tier="3"]:not(.flat){background:linear-gradient(110deg,#30228e,#7324
 button[data-tier="4"]:not(.flat){background:linear-gradient(115deg,#003dc2,#6020c9 53%,#bd005b);color:white;border-color:transparent;box-shadow:0 0 0 2px #8168ff38,0 2px 10px #0057ff4d}
 @media(max-width:520px){button[data-tier]{font-size:10px;padding:1px 3px}}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
-</style><button type="button"></button>`;
+button[data-custom][data-tier]{padding:1px 0!important;background:none!important;border:0!important;box-shadow:none!important}</style><button type="button"></button>`;
+      inner.adoptedStyleSheets=[chips];
       const b=inner.querySelector('button');
       slots.set(host,{b});
       b.addEventListener('focus',()=>show(host));b.addEventListener('blur',hide);
@@ -56,14 +79,21 @@ button[data-tier="4"]:not(.flat){background:linear-gradient(115deg,#003dc2,#6020
     if(active===host&&data.item?.id!==x.id)hide();
     data.item=x;
     const label=Pulse.badge(x);
-    if(b.textContent!==label)b.textContent=label;
+    const custom=skin!=='original';
+    const html=custom?PickSkins.render(skin,x.tier,Pulse.fmt(x.velocity),cfg.inline):'';
+    if(custom&&data.html!==html)b.innerHTML=html;
+    if(!custom&&(data.html||b.textContent!==label))b.textContent=label;
+    data.html=html;
+    b.toggleAttribute('data-custom',custom);
     b.dataset.tier=x.tier;b.dataset.level=x.stage;b.classList.toggle('flat',cfg.inline);
     if(!data.color||data.background!==document.body.style.backgroundColor){
       data.background=document.body.style.backgroundColor;
       data.color=getComputedStyle(user).color;
     }
     b.classList.toggle('dark',Number(data.color.match(/\d+/)?.[0])>150);
-    b.setAttribute('aria-label',Pulse.describe(x)+'，点击打开流速榜');
+    data.description=Pulse.describe(x);
+    if(custom)data.description=data.description.replace(label,PickSkins.title(skin,x.tier)+' '+Pulse.fmt(x.velocity)+'/h');
+    b.setAttribute('aria-label',data.description+'，点击打开流速榜');
     if(active===host)show(host);
   }
   return {draw,hide};

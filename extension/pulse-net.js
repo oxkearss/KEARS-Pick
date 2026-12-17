@@ -16,6 +16,25 @@
     return /^promoted-/i.test(String(obj.entryId || '')) || !!item.promotedMetadata || !!item.promoted_metadata;
   }
 
+  function authorOf(tweet,legacy){
+    const u=tweet.core?.user_results?.result;
+    if(!u||u.privacy?.protected||u.legacy?.protected||tweet.limitedActionResults?.reason==='Protected')return null;
+    const l=u.legacy||{},r=u.relationship_perspectives||{};
+    const user=String(u.core?.screen_name||l.screen_name||'').toLowerCase();
+    const uid=String(u.rest_id||legacy.user_id_str||'');
+    if(!/^[a-z0-9_]{1,15}$/.test(user)||!/^\d{1,24}$/.test(uid))return null;
+    return {user,uid,fans:l.followers_count??u.public_metrics?.followers_count,
+      following:l.friends_count??u.public_metrics?.following_count,
+      created:Date.parse(u.core?.created_at||l.created_at)||0,
+      bio:String(l.description||u.profile_bio?.description||'').slice(0,300),
+      follows:r.followed_by??l.followed_by,followed:r.following??l.following,
+      quotes:legacy.quote_count,
+      kind:legacy.retweeted_status_result||legacy.retweeted_status_id_str?'repost':
+        legacy.in_reply_to_status_id_str||legacy.in_reply_to_user_id_str?'reply':
+        legacy.is_quote_status||tweet.quoted_status_result?'quote':
+        legacy.is_quote_status===false?'post':'unknown'};
+  }
+
   function extract(result) {
     const tweet = result?.tweet || result;
     const legacy = tweet?.legacy;
@@ -24,7 +43,7 @@
     if (!/^\d{1,24}$/.test(id)) return null;
     const views = tweet.views?.count != null ? parseInt(tweet.views.count, 10) : NaN;
     const item = {
-      id,
+      id,author:authorOf(tweet,legacy),
       views: Number.isFinite(views) && views >= 0 ? views : null,
       likes: Number.isFinite(legacy.favorite_count) ? legacy.favorite_count : null,
       retweets: Number.isFinite(legacy.retweet_count) ? legacy.retweet_count : null,
@@ -32,7 +51,7 @@
       bookmarks: Number.isFinite(legacy.bookmark_count) ? legacy.bookmark_count : null,
       date: legacy.created_at ? (Date.parse(legacy.created_at) || 0) : 0
     };
-    return (item.views !== null || item.bookmarks !== null) ? item : null;
+    return (item.author || item.views !== null || item.bookmarks !== null) ? item : null;
   }
 
   function walk(obj, out) {
@@ -59,7 +78,7 @@
     for (const item of items) {
       const prev = cache.get(item.id);
       const merged = prev ? {
-        id: item.id,
+        id: item.id,author:item.author,
         views: item.views ?? prev.views,
         likes: item.likes ?? prev.likes,
         retweets: item.retweets ?? prev.retweets,

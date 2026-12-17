@@ -13,6 +13,23 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
   return true;
 });
 
+importScripts('profile-rules.js');
+chrome.runtime.onMessage.addListener((m,sender,reply)=>{
+  if(m?.channel!=='pick-profiles'||sender.id!==chrome.runtime.id||!Desk.valid(m.owner))return;
+  const key='profiles:'+m.owner, pref='desk:'+m.owner;
+  queue=queue.then(async()=>{
+    const saved=await chrome.storage.local.get([key,pref]);
+    if(m.clear){
+      if(saved[pref]?.profiles!==false)throw Error('请先关闭画像');
+      await chrome.storage.local.remove(key);
+    }else if(saved[pref]?.profiles!==false){
+      const rows=ProfileRules.merge(saved[key]||{},m.items,Date.now());
+      await chrome.storage.local.set({[key]:rows});
+    }
+    reply({ok:true});
+  }).catch(()=>reply({ok:false}));
+  return true;
+});
 importScripts('archive.js');
 const pending=new Map();
 function commit(owner,x,dest){
